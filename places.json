@@ -46,6 +46,25 @@
    "lastMentioned": "2026-12"
   },
   {
+   "id": "e72011fcadbf",
+   "name": "광안사잇길 얼리 크리스마스 축제",
+   "address": "부산 수영구 수영로 576",
+   "region": "수영구",
+   "lat": 35.157928,
+   "lng": 129.113171,
+   "oneLiner": "빈티지 장터와 만들기 체험이 열리는 이틀짜리 골목 축제",
+   "tags": {
+    "date": 2
+   },
+   "recentCount": 2,
+   "lastMentioned": "2026-12",
+   "event": {
+    "kind": "festival",
+    "start": "2026-12-12",
+    "end": "2026-12-13"
+   }
+  },
+  {
    "id": "85f4ffe20a0e",
    "name": "대대리 곤드레 한정식 행주산성점",
    "address": "경기 고양시 덕양구 행주산성로144번길 29",
@@ -60,38 +79,8 @@
    "lastMentioned": "2026-12"
   },
   {
-   "id": "85a198fa0e8f",
-   "name": "더바이킹",
-   "address": "서울 서초구 사평대로 205",
-   "region": "서초구",
-   "lat": 37.504486,
-   "lng": 127.007838,
-   "oneLiner": "고속터미널역의 한우·킹크랩·랍스터 무제한 뷔페",
-   "tags": {
-    "friends": 3
-   },
-   "recentCount": 2,
-   "lastMentioned": "2026-12"
-  },
-  {
-   "id": "26e609ff2cb1",
-   "name": "동화고옥 롯데월드몰점",
-   "address": "서울특별시 송파구 올림픽로 300",
-   "region": "송파구",
-   "lat": 37.513639,
-   "lng": 127.104299,
-   "oneLiner": "5만 원대 코스와 단품이 있는 롯데월드몰의 다이닝",
-   "tags": {
-    "date": 2,
-    "friends": 2,
-    "parents": 2
-   },
-   "recentCount": 2,
-   "lastMentioned": "2026-11"
-  },
-  {
    "id": "9c0349d3d1f5",
-   "name": "따우전드 성수",
+   "name": "따우전드 성수(THOUSAND)",
    "address": "서울 성동구 연무장1길 7 1층",
    "region": "성동구",
    "lat": 37.544642,
@@ -131,20 +120,6 @@
    },
    "recentCount": 2,
    "lastMentioned": "2026-12"
-  },
-  {
-   "id": "5bd9759e243f",
-   "name": "볼베르",
-   "address": "서울 마포구 월드컵로 41 2층",
-   "region": "마포구",
-   "lat": 37.553008,
-   "lng": 126.911886,
-   "oneLiner": "",
-   "tags": {
-    "alone": 2
-   },
-   "recentCount": 2,
-   "lastMentioned": "2026-10"
   },
   {
    "id": "668b916fdc7c",
@@ -219,7 +194,7 @@
   },
   {
    "id": "1d42742cc994",
-   "name": "트웰브 남산",
+   "name": "트웰브 남산점",
    "address": "서울 중구 장충단로 180",
    "region": "중구",
    "lat": 37.560447,
@@ -228,21 +203,6 @@
    "tags": {
     "date": 2,
     "friends": 2
-   },
-   "recentCount": 2,
-   "lastMentioned": "2026-12"
-  },
-  {
-   "id": "9a5ebf2b9238",
-   "name": "티살롱 바이 팔레드 신",
-   "address": "서울 중구 퇴계로 67 레스케이프 호텔 6층",
-   "region": "중구",
-   "lat": 37.559734,
-   "lng": 126.979526,
-   "oneLiner": "아기의자와 기저귀갈이대가 있는 호텔 6층 코스 식당",
-   "tags": {
-    "friends": 2,
-    "kids": 3
    },
    "recentCount": 2,
    "lastMentioned": "2026-12"
@@ -354,6 +314,20 @@
    "lat": 37.574502,
    "lng": 126.991397,
    "oneLiner": "종로3가역 근처, 혼자 조용히 머물며 생각하기 좋은 카페",
+   "tags": {
+    "alone": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-01"
+  },
+  {
+   "id": "04a94482bb09",
+   "name": "고미태",
+   "address": "서울 마포구 월드컵로 41",
+   "region": "마포구",
+   "lat": 37.553008,
+   "lng": 126.911886,
+   "oneLiner": "",
    "tags": {
     "alone": 2
    },
@@ -854,6 +828,20 @@
    "lastMentioned": "2026-12"
   },
   {
+   "id": "85a198fa0e8f",
+   "name": "더바이킹",
+   "address": "서울 서초구 사평대로 205",
+   "region": "서초구",
+   "lat": 37.504486,
+   "lng": 127.007838,
+   "oneLiner": "고속터미널역의 한우·킹크랩·랍스터 무제한 뷔페",
+   "tags": {
+    "friends": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-09"
+  },
+  {
    "id": "49c30ef040cd",
    "name": "더소가카페 서촌점",
    "address": "서울 종로구 필운대로 44 1층, 2층",
@@ -954,6 +942,20 @@
    "lastMentioned": "2026-11"
   },
   {
+   "id": "5ba9b355f14e",
+   "name": "동화고옥 롯데월드몰점",
+   "address": "서울 송파구 올림픽로 300",
+   "region": "송파구",
+   "lat": 37.513639,
+   "lng": 127.104299,
+   "oneLiner": "석촌호수가 보이는 궁중 음식 코스",
+   "tags": {
+    "parents": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-04"
+  },
+  {
    "id": "947edbe001c7",
    "name": "드말리",
    "address": "경기 하남시 미사강변한강로 353",
@@ -1036,6 +1038,20 @@
    },
    "recentCount": 1,
    "lastMentioned": "2026-11"
+  },
+  {
+   "id": "9a5ebf2b9238",
+   "name": "레스케이프 팔레드 신",
+   "address": "서울 중구 퇴계로 67 레스케이프 호텔 6층",
+   "region": "중구",
+   "lat": 37.559734,
+   "lng": 126.979526,
+   "oneLiner": "아기의자와 기저귀갈이대가 있는 호텔 6층 코스 식당",
+   "tags": {
+    "kids": 3
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-09"
   },
   {
    "id": "25bde14ba8b9",
@@ -1542,6 +1558,20 @@
    },
    "recentCount": 1,
    "lastMentioned": "2026-02"
+  },
+  {
+   "id": "5bd9759e243f",
+   "name": "볼베르",
+   "address": "서울 마포구 월드컵로 41 2층",
+   "region": "마포구",
+   "lat": 37.553008,
+   "lng": 126.911886,
+   "oneLiner": "",
+   "tags": {
+    "alone": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-10"
   },
   {
    "id": "c55a36935855",
@@ -2096,19 +2126,18 @@
    "lastMentioned": "2026-11"
   },
   {
-   "id": "718955420269",
-   "name": "써퍼 청담",
-   "address": "서울 강남구 삼성로 634 B1",
+   "id": "9719bb5092f8",
+   "name": "신촌설렁탕 대치점",
+   "address": "서울특별시 강남구 도곡로63길 13",
    "region": "강남구",
-   "lat": 37.516638,
-   "lng": 127.051863,
-   "oneLiner": "공연을 보며 즐기는 청담의 재즈바",
+   "lat": 37.497815,
+   "lng": 127.054044,
+   "oneLiner": "24시간 여는 대치동 설렁탕집",
    "tags": {
-    "date": 2,
-    "friends": 2
+    "alone": 2
    },
    "recentCount": 1,
-   "lastMentioned": "2026-12"
+   "lastMentioned": "2026-11"
   },
   {
    "id": "3e22284df848",
@@ -2844,13 +2873,13 @@
    "lastMentioned": "2026-09"
   },
   {
-   "id": "9719bb5092f8",
+   "id": "c362a288c48e",
    "name": "진심왕돈까스 대치점",
    "address": "서울특별시 강남구 도곡로63길 13",
    "region": "강남구",
    "lat": 37.497815,
    "lng": 127.054044,
-   "oneLiner": "24시간 여는 대치동 설렁탕집",
+   "oneLiner": "큼직한 왕돈까스를 파는 대치동 식당",
    "tags": {
     "alone": 2
    },
@@ -2884,6 +2913,20 @@
    },
    "recentCount": 1,
    "lastMentioned": "2026-12"
+  },
+  {
+   "id": "718955420269",
+   "name": "청담나인",
+   "address": "서울 강남구 삼성로 634 B1",
+   "region": "강남구",
+   "lat": 37.516638,
+   "lng": 127.051863,
+   "oneLiner": "공연을 보며 즐기는 청담의 재즈바",
+   "tags": {
+    "date": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2025-12"
   },
   {
    "id": "88bc23226150",
@@ -3268,6 +3311,21 @@
    "lastMentioned": "2026-03"
   },
   {
+   "id": "26e609ff2cb1",
+   "name": "콘피에르 셀렉션 롯데월드몰점",
+   "address": "서울특별시 송파구 올림픽로 300",
+   "region": "송파구",
+   "lat": 37.513639,
+   "lng": 127.104299,
+   "oneLiner": "5만 원대 코스와 단품이 있는 롯데월드몰의 다이닝",
+   "tags": {
+    "date": 2,
+    "friends": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-11"
+  },
+  {
    "id": "446a8f4c1e6e",
    "name": "콜렉트마이페이보릿",
    "address": "서울 성북구 고려대로8길 33",
@@ -3308,6 +3366,25 @@
    },
    "recentCount": 1,
    "lastMentioned": "2026-12"
+  },
+  {
+   "id": "687e51f820d6",
+   "name": "크리스마스 빌리지 부산",
+   "address": "부산광역시 해운대구 수영강변대로 120",
+   "region": "해운대구",
+   "lat": 35.17104,
+   "lng": 129.127086,
+   "oneLiner": "영화의전당 야외광장에 서는 겨울 크리스마스 마켓(유료 입장)",
+   "tags": {
+    "date": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-11",
+   "event": {
+    "kind": "festival",
+    "start": "2026-11-26",
+    "end": "2026-12-25"
+   }
   },
   {
    "id": "2443e25633cc",
@@ -3396,6 +3473,20 @@
    "lastMentioned": "2026-11"
   },
   {
+   "id": "b45b796934f2",
+   "name": "텍사스데브라질 센트럴시티점",
+   "address": "서울 서초구 사평대로 205",
+   "region": "서초구",
+   "lat": 37.504486,
+   "lng": 127.007838,
+   "oneLiner": "슈하스코를 테이블에서 썰어 주는 브라질식 그릴, 인원 많은 모임에 맞다",
+   "tags": {
+    "friends": 3
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
    "id": "05cc7ca2e524",
    "name": "토북베이커리카페",
    "address": "부산 강서구 낙동남로 526-1",
@@ -3452,6 +3543,20 @@
    },
    "recentCount": 1,
    "lastMentioned": "2025-12"
+  },
+  {
+   "id": "bb365d623a4c",
+   "name": "티살롱 바이 팔레드 신",
+   "address": "서울 중구 퇴계로 67",
+   "region": "중구",
+   "lat": 37.559734,
+   "lng": 126.979526,
+   "oneLiner": "붉은 벨벳 살롱에서 티세트를 내는 호텔 6층 티룸",
+   "tags": {
+    "friends": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
   },
   {
    "id": "d09e6a84db9e",
@@ -3888,19 +3993,18 @@
    "lastMentioned": "2026-12"
   },
   {
-   "id": "f06b6eaa395d",
+   "id": "c645fc637cc9",
    "name": "행궁정찬",
-   "address": "경기도 수원시 영통구 광교중앙로 140",
+   "address": "경기 수원시 영통구 광교중앙로 140",
    "region": "수원시 영통구",
    "lat": 37.285829,
    "lng": 127.059451,
-   "oneLiner": "펫존이 따로 있는 수원 광교의 갈릭 요리 패밀리 레스토랑",
+   "oneLiner": "광교호수공원이 보이는 보리굴비·꼬막 한정식",
    "tags": {
-    "parents": 2,
-    "dog": 3
+    "parents": 2
    },
    "recentCount": 1,
-   "lastMentioned": "2026-12"
+   "lastMentioned": "2026-04"
   },
   {
    "id": "d47f48ea8990",
@@ -4145,6 +4249,21 @@
    "lastMentioned": "2026-09"
   },
   {
+   "id": "f06b6eaa395d",
+   "name": "매드포갈릭 수원컨벤션센터점",
+   "address": "경기도 수원시 영통구 광교중앙로 140",
+   "region": "수원시 영통구",
+   "lat": 37.285829,
+   "lng": 127.059451,
+   "oneLiner": "펫존이 따로 있는 수원 광교의 갈릭 요리 패밀리 레스토랑",
+   "tags": {
+    "parents": 1,
+    "dog": 3
+   },
+   "recentCount": 0,
+   "lastMentioned": "2026-12"
+  },
+  {
    "id": "7e750b66f189",
    "name": "모티 명촌점",
    "address": "울산 북구 명촌8길 33",
@@ -4271,6 +4390,20 @@
    },
    "recentCount": 0,
    "lastMentioned": "2026-11"
+  },
+  {
+   "id": "55805141b774",
+   "name": "써퍼 청담",
+   "address": "서울 강남구 삼성로 634",
+   "region": "강남구",
+   "lat": 37.516638,
+   "lng": 127.051863,
+   "oneLiner": "라이브 무대가 있는 청담 다이닝",
+   "tags": {
+    "friends": 2
+   },
+   "recentCount": 0,
+   "lastMentioned": "2026-12"
   },
   {
    "id": "71fc57c5dc85",
