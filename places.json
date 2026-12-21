@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21",
+ "generatedAt": "2026-12-22",
  "coordSource": "소상공인시장진흥공단 상가(상권)정보 2026-09",
  "places": [
   {
@@ -14,6 +14,52 @@
     "alone": 2
    },
    "recentCount": 5,
+   "lastMentioned": "2026-12"
+  },
+  {
+   "id": "9c0349d3d1f5",
+   "name": "따우전드 성수점",
+   "address": "서울 성동구 연무장1길 7 1층",
+   "region": "성동구",
+   "lat": 37.544642,
+   "lng": 127.05031,
+   "oneLiner": "성수에서 반려견과 실내에 함께 들어갈 수 있는 카페, 이동가방이나 개모차 필요",
+   "tags": {
+    "date": 1,
+    "dog": 3
+   },
+   "recentCount": 4,
+   "lastMentioned": "2026-12"
+  },
+  {
+   "id": "1926644b5ade",
+   "name": "클래식 해례커피 성수본점",
+   "address": "서울 성동구 연무장길 28-20 1층",
+   "region": "성동구",
+   "lat": 37.542848,
+   "lng": 127.052209,
+   "oneLiner": "성수에서 반려견과 실내에 함께 들어갈 수 있는 카페",
+   "tags": {
+    "date": 1,
+    "dog": 2
+   },
+   "recentCount": 4,
+   "lastMentioned": "2026-12"
+  },
+  {
+   "id": "8f42fa11ae53",
+   "name": "투하츠 베이커리",
+   "address": "경기 의정부시 호국로 1800",
+   "region": "의정부시",
+   "lat": 37.76612,
+   "lng": 127.096277,
+   "oneLiner": "연말에 큰 트리를 세우는 반려견 동반 카페",
+   "tags": {
+    "date": 1,
+    "kids": 3,
+    "dog": 3
+   },
+   "recentCount": 4,
    "lastMentioned": "2026-12"
   },
   {
@@ -45,6 +91,22 @@
    "lastMentioned": "2026-12"
   },
   {
+   "id": "2d0dae173b50",
+   "name": "삼옥",
+   "address": "서울 성동구 아차산로7길 17-1 3층",
+   "region": "성동구",
+   "lat": 37.54673,
+   "lng": 127.054668,
+   "oneLiner": "혼카페 목록에 오른 성동구 카페",
+   "tags": {
+    "alone": 2,
+    "date": 1,
+    "dog": 2
+   },
+   "recentCount": 3,
+   "lastMentioned": "2026-12"
+  },
+  {
    "id": "5fa636697c1e",
    "name": "아마츄어작업실 광장시장점",
    "address": "서울 종로구 대학로1길 31 1층",
@@ -68,6 +130,21 @@
    "oneLiner": "고요한 분위기의 망원동 작은 카페, 비건 디저트",
    "tags": {
     "alone": 2
+   },
+   "recentCount": 3,
+   "lastMentioned": "2026-12"
+  },
+  {
+   "id": "4fa0bbf00017",
+   "name": "포레스트아웃팅스 송도점",
+   "address": "인천 연수구 청량로 145",
+   "region": "연수구",
+   "lat": 37.420036,
+   "lng": 126.65227,
+   "oneLiner": "잔디정원이 있는 송도의 초대형 카페, 연말 장식이 화려하다",
+   "tags": {
+    "date": 1,
+    "dog": 3
    },
    "recentCount": 3,
    "lastMentioned": "2026-12"
@@ -114,6 +191,20 @@
    },
    "recentCount": 2,
    "lastMentioned": "2026-12"
+  },
+  {
+   "id": "d08e6573510f",
+   "name": "곰내제468",
+   "address": "부산 기장군 정관읍 곰내길 468",
+   "region": "기장군",
+   "lat": 35.306304,
+   "lng": 129.172505,
+   "oneLiner": "부모님과 들르기 좋은 곳으로 꼽힌 정관 곰내길의 가게",
+   "tags": {
+    "parents": 2
+   },
+   "recentCount": 2,
+   "lastMentioned": "2026-09"
   },
   {
    "id": "72102f39fe67",
@@ -186,14 +277,15 @@
    "lastMentioned": "2026-12"
   },
   {
-   "id": "9c0349d3d1f5",
-   "name": "따우전드 성수(THOUSAND)",
-   "address": "서울 성동구 연무장1길 7 1층",
+   "id": "2445811a00f3",
+   "name": "러프러프 성수",
+   "address": "서울 성동구 연무장길 81 401호",
    "region": "성동구",
-   "lat": 37.544642,
-   "lng": 127.05031,
+   "lat": 37.541701,
+   "lng": 127.058251,
    "oneLiner": "성수에서 반려견과 실내에 함께 들어갈 수 있는 카페, 이동가방이나 개모차 필요",
    "tags": {
+    "date": 1,
     "dog": 3
    },
    "recentCount": 2,
@@ -299,6 +391,21 @@
    "lastMentioned": "2026-08"
   },
   {
+   "id": "12f33c5b3a6f",
+   "name": "사일런트",
+   "address": "인천 연수구 연구단지로55번길 16 2층",
+   "region": "연수구",
+   "lat": 37.377732,
+   "lng": 126.664354,
+   "oneLiner": "빨간 리본 트리로 꾸민 송도의 카페",
+   "tags": {
+    "date": 1,
+    "dog": 3
+   },
+   "recentCount": 2,
+   "lastMentioned": "2026-12"
+  },
+  {
    "id": "b347136ae2af",
    "name": "산새코에",
    "address": "서울 강남구 압구정로30길 60",
@@ -313,15 +420,15 @@
    "lastMentioned": "2026-12"
   },
   {
-   "id": "2d0dae173b50",
-   "name": "삼옥",
-   "address": "서울 성동구 아차산로7길 17-1 3층",
-   "region": "성동구",
-   "lat": 37.54673,
-   "lng": 127.054668,
-   "oneLiner": "혼카페 목록에 오른 성동구 카페",
+   "id": "d4eab534b973",
+   "name": "서생이화",
+   "address": "울산 울주군 서생면 용연길 160",
+   "region": "울주군",
+   "lat": 35.356842,
+   "lng": 129.307877,
+   "oneLiner": "부모님 모시고 가기 좋은 곳으로 꼽힌 서생면 한정식집",
    "tags": {
-    "alone": 2
+    "parents": 2
    },
    "recentCount": 2,
    "lastMentioned": "2026-12"
@@ -336,6 +443,35 @@
    "oneLiner": "혼카페 목록에 오른 서대문구 카페",
    "tags": {
     "alone": 2
+   },
+   "recentCount": 2,
+   "lastMentioned": "2026-12"
+  },
+  {
+   "id": "18c6bd24853d",
+   "name": "슈티뭉하우스",
+   "address": "경기 안성시 중앙로367번길 34",
+   "region": "안성시",
+   "lat": 37.009347,
+   "lng": 127.268525,
+   "oneLiner": "강아지와 함께 크리스마스를 즐기는 안성의 카페",
+   "tags": {
+    "dog": 3
+   },
+   "recentCount": 2,
+   "lastMentioned": "2026-12"
+  },
+  {
+   "id": "4672a81792bf",
+   "name": "스웨이커피스테이션",
+   "address": "서울 서대문구 연희로11길 61",
+   "region": "서대문구",
+   "lat": 37.568967,
+   "lng": 126.928563,
+   "oneLiner": "연희동, 대형견도 실내에 함께 들어가는 카페",
+   "tags": {
+    "date": 1,
+    "dog": 2
    },
    "recentCount": 2,
    "lastMentioned": "2026-12"
@@ -395,6 +531,20 @@
    },
    "recentCount": 2,
    "lastMentioned": "2026-12"
+  },
+  {
+   "id": "caf825d21c45",
+   "name": "우정갈비",
+   "address": "부산 금정구 금샘로 353",
+   "region": "금정구",
+   "lat": 35.254749,
+   "lng": 129.084537,
+   "oneLiner": "부모님 모시고 가기 좋은 곳으로 꼽힌 금정구 갈빗집",
+   "tags": {
+    "parents": 2
+   },
+   "recentCount": 2,
+   "lastMentioned": "2026-09"
   },
   {
    "id": "ccde55669f85",
@@ -501,22 +651,6 @@
    "lastMentioned": "2026-12"
   },
   {
-   "id": "8f42fa11ae53",
-   "name": "투하츠 베이커리",
-   "address": "경기 의정부시 호국로 1800",
-   "region": "의정부시",
-   "lat": 37.76612,
-   "lng": 127.096277,
-   "oneLiner": "연말에 큰 트리를 세우는 반려견 동반 카페",
-   "tags": {
-    "date": 1,
-    "kids": 3,
-    "dog": 3
-   },
-   "recentCount": 2,
-   "lastMentioned": "2026-12"
-  },
-  {
    "id": "1d42742cc994",
    "name": "트웰브 남산점",
    "address": "서울 중구 장충단로 180",
@@ -530,21 +664,6 @@
    },
    "recentCount": 2,
    "lastMentioned": "2026-12"
-  },
-  {
-   "id": "4fa0bbf00017",
-   "name": "포레스트아웃팅스 송도점",
-   "address": "인천 연수구 청량로 145",
-   "region": "연수구",
-   "lat": 37.420036,
-   "lng": 126.65227,
-   "oneLiner": "잔디정원이 있는 송도의 초대형 카페, 연말 장식이 화려하다",
-   "tags": {
-    "date": 1,
-    "dog": 3
-   },
-   "recentCount": 2,
-   "lastMentioned": "2026-11"
   },
   {
    "id": "e21ef49323da",
@@ -645,20 +764,6 @@
    "lastMentioned": "2026-12"
   },
   {
-   "id": "1926644b5ade",
-   "name": "해례커피 성수 본점",
-   "address": "서울 성동구 연무장길 28-20 1층",
-   "region": "성동구",
-   "lat": 37.542848,
-   "lng": 127.052209,
-   "oneLiner": "성수에서 반려견과 실내에 함께 들어갈 수 있는 카페",
-   "tags": {
-    "dog": 2
-   },
-   "recentCount": 2,
-   "lastMentioned": "2026-12"
-  },
-  {
    "id": "d47f48ea8990",
    "name": "행운다방",
    "address": "서울 영등포구 도림로133길 9 2층",
@@ -671,6 +776,20 @@
    },
    "recentCount": 2,
    "lastMentioned": "2026-12"
+  },
+  {
+   "id": "6df705914a00",
+   "name": "1984그수육집칼국수",
+   "address": "부산 해운대구 해운대해변로357번길 2",
+   "region": "해운대구",
+   "lat": 35.164228,
+   "lng": 129.168719,
+   "oneLiner": "부모님과 가기 좋은 곳으로 꼽힌 해운대 수육·칼국수집",
+   "tags": {
+    "parents": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-08"
   },
   {
    "id": "9d942051c522",
@@ -715,6 +834,25 @@
    "lastMentioned": "2026-01"
   },
   {
+   "id": "b3179ca4bb9f",
+   "name": "겉은 바삭하게 속은 과학으로",
+   "address": "서울 노원구 한글비석로 160",
+   "region": "노원구",
+   "lat": 37.641997,
+   "lng": 127.077444,
+   "oneLiner": "과자가 바삭한 이유와 만드는 과정을 알아보는 무료 과학 전시",
+   "tags": {
+    "kids": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-11",
+   "event": {
+    "kind": "exhibition",
+    "start": "2026-11-27",
+    "end": "2027-05-30"
+   }
+  },
+  {
    "id": "a914c4d9dbc3",
    "name": "겸사서울",
    "address": "서울특별시 마포구 성미산로 184",
@@ -727,6 +865,34 @@
    },
    "recentCount": 1,
    "lastMentioned": "2026-12"
+  },
+  {
+   "id": "36a0ea21c2fa",
+   "name": "경도갈비",
+   "address": "경남 양산시 하북면 신평남부길 101-2",
+   "region": "양산시",
+   "lat": 35.488004,
+   "lng": 129.087781,
+   "oneLiner": "부모님과 가기 좋은 곳으로 꼽힌 양산 하북면 갈빗집",
+   "tags": {
+    "parents": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-08"
+  },
+  {
+   "id": "3fbead5f7923",
+   "name": "고깃바",
+   "address": "서울 성동구 연무장길 37-17 지층 101호",
+   "region": "성동구",
+   "lat": 37.543424,
+   "lng": 127.053636,
+   "oneLiner": "1인 테이블에서 소량 고기를 혼자 구워 먹는 성수 고깃집",
+   "tags": {
+    "alone": 3
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-02"
   },
   {
    "id": "04a94482bb09",
@@ -755,6 +921,21 @@
    },
    "recentCount": 1,
    "lastMentioned": "2026-04"
+  },
+  {
+   "id": "e824af861bec",
+   "name": "고양스타필드",
+   "address": "경기 고양시 덕양구 고양대로 1955",
+   "region": "고양시 덕양구",
+   "lat": 37.646976,
+   "lng": 126.894778,
+   "oneLiner": "반려견과 함께 쇼핑하며 트리를 보는 고양의 쇼핑몰",
+   "tags": {
+    "date": 1,
+    "dog": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
   },
   {
    "id": "f0989cd5277b",
@@ -797,6 +978,20 @@
    },
    "recentCount": 1,
    "lastMentioned": "2026-04"
+  },
+  {
+   "id": "d09d0a413dc4",
+   "name": "구름집",
+   "address": "서울특별시 은평구 연서로48길 33-1",
+   "region": "은평구",
+   "lat": 37.638268,
+   "lng": 126.938343,
+   "oneLiner": "통창 너머 한옥마을 지붕과 북한산이 보이는 은평의 샤브샤브집",
+   "tags": {
+    "parents": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-08"
   },
   {
    "id": "d3e084763825",
@@ -842,6 +1037,36 @@
    "lastMentioned": "2026-09"
   },
   {
+   "id": "a5507c0a852d",
+   "name": "그린케이브",
+   "address": "경기 김포시 하성면 애기봉로 809-5",
+   "region": "김포시",
+   "lat": 37.719917,
+   "lng": 126.627145,
+   "oneLiner": "반려견과 들르기 좋은 김포 하성면의 카페",
+   "tags": {
+    "date": 1,
+    "dog": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
+   "id": "4efbfdc24108",
+   "name": "글래드베이크샵",
+   "address": "경기 고양시 일산동구 일산로463번길 34 1층",
+   "region": "고양시 일산동구",
+   "lat": 37.672927,
+   "lng": 126.774567,
+   "oneLiner": "반려견과 함께 가는 일산의 베이크숍",
+   "tags": {
+    "date": 1,
+    "dog": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
    "id": "aa4e9487311e",
    "name": "금수연남",
    "address": "서울 마포구 동교로39길 7",
@@ -854,6 +1079,20 @@
    },
    "recentCount": 1,
    "lastMentioned": "2026-03"
+  },
+  {
+   "id": "26833d258f96",
+   "name": "금죽헌",
+   "address": "부산 금정구 산성로 531 1층",
+   "region": "금정구",
+   "lat": 35.244168,
+   "lng": 129.056695,
+   "oneLiner": "부모님과 연말에 가기 좋은 곳으로 꼽힌 금정산성의 식당",
+   "tags": {
+    "parents": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
   },
   {
    "id": "4cb6ed35fa8e",
@@ -936,6 +1175,35 @@
    "oneLiner": "",
    "tags": {
     "friends": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
+   "id": "61ddfeec25f6",
+   "name": "김포현대아울렛",
+   "address": "경기 김포시 고촌읍 아라육로152번길 100",
+   "region": "김포시",
+   "lat": 37.597237,
+   "lng": 126.785236,
+   "oneLiner": "반려견과 크리스마스 장식을 보러 가는 김포의 아울렛",
+   "tags": {
+    "date": 1,
+    "dog": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
+   "id": "3697e0c34a94",
+   "name": "꼬막한상",
+   "address": "부산 기장군 기장해안로 136 모닝시티 1층",
+   "region": "기장군",
+   "lat": 35.1904,
+   "lng": 129.214343,
+   "oneLiner": "부모님과 가기 좋은 곳으로 꼽힌 기장 해안로의 꼬막 정식집",
+   "tags": {
+    "parents": 2
    },
    "recentCount": 1,
    "lastMentioned": "2026-12"
@@ -1293,6 +1561,21 @@
    "lastMentioned": "2026-02"
   },
   {
+   "id": "ccf1deebc625",
+   "name": "더현대 서울",
+   "address": "서울 영등포구 여의대로 108",
+   "region": "영등포구",
+   "lat": 37.525197,
+   "lng": 126.929114,
+   "oneLiner": "강아지와 쇼핑하며 대형 트리를 보는 여의도 백화점",
+   "tags": {
+    "date": 1,
+    "dog": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
    "id": "002ff198f90b",
    "name": "데블스램&펍 문정점",
    "address": "서울 송파구 송파대로 167",
@@ -1334,6 +1617,20 @@
    },
    "recentCount": 1,
    "lastMentioned": "2026-01"
+  },
+  {
+   "id": "d80e847440c2",
+   "name": "도시크랩 광안점",
+   "address": "부산 수영구 민락수변로 125 3층 301호",
+   "region": "수영구",
+   "lat": 35.155255,
+   "lng": 129.134082,
+   "oneLiner": "부모님과 연말에 가기 좋은 민락수변로의 게 요리집",
+   "tags": {
+    "parents": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
   },
   {
    "id": "9f1acc77a71e",
@@ -1532,20 +1829,6 @@
    "lastMentioned": "2026-10"
   },
   {
-   "id": "2445811a00f3",
-   "name": "러프러프 성수",
-   "address": "서울 성동구 연무장길 81 401호",
-   "region": "성동구",
-   "lat": 37.541701,
-   "lng": 127.058251,
-   "oneLiner": "성수에서 반려견과 실내에 함께 들어갈 수 있는 카페, 이동가방이나 개모차 필요",
-   "tags": {
-    "dog": 3
-   },
-   "recentCount": 1,
-   "lastMentioned": "2026-12"
-  },
-  {
    "id": "11356dfb2ae7",
    "name": "레드파이프",
    "address": "경기도 파주시 지목로 17-7",
@@ -1588,6 +1871,20 @@
    "lastMentioned": "2026-09"
   },
   {
+   "id": "4e0311a44e44",
+   "name": "로우앵글클럽",
+   "address": "서울 강동구 천중로 32",
+   "region": "강동구",
+   "lat": 37.54537,
+   "lng": 127.125266,
+   "oneLiner": "강아지 손님 이름을 불러 주는 강동구의 애견동반 카페",
+   "tags": {
+    "dog": 3
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
    "id": "4d91814f46fa",
    "name": "로이앤메이",
    "address": "제주특별자치도 서귀포시 성산읍 온평상하로15번길 12-7",
@@ -1614,6 +1911,20 @@
    },
    "recentCount": 1,
    "lastMentioned": "2026-03"
+  },
+  {
+   "id": "e974c7de78e9",
+   "name": "루덴시아",
+   "address": "경기 여주시 산북면 금품1로 177",
+   "region": "여주시",
+   "lat": 37.401582,
+   "lng": 127.461433,
+   "oneLiner": "크리스마스 시즌에 사전 예약이 필요한 여주의 유럽풍 테마파크",
+   "tags": {
+    "dog": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
   },
   {
    "id": "645e43d85563",
@@ -1714,6 +2025,20 @@
    "lastMentioned": "2026-11"
   },
   {
+   "id": "10af150e4c56",
+   "name": "마망젤라또",
+   "address": "서울특별시 성동구 연무장9길 8",
+   "region": "성동구",
+   "lat": 37.542936,
+   "lng": 127.055978,
+   "oneLiner": "성수 골목 초입의 젤라또 가게",
+   "tags": {
+    "kids": 1
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
    "id": "3aa89c26348f",
    "name": "마시레치킨",
    "address": "제주특별자치도 제주시 애월읍 하귀로 61",
@@ -1794,6 +2119,36 @@
    },
    "recentCount": 1,
    "lastMentioned": "2026-10"
+  },
+  {
+   "id": "0e771dfeaa4d",
+   "name": "메리노",
+   "address": "서울 성동구 서울숲길 24 1층",
+   "region": "성동구",
+   "lat": 37.54788,
+   "lng": 127.039991,
+   "oneLiner": "털실로 채운 벽 앞에 트리를 둔 서울숲 카페",
+   "tags": {
+    "date": 1,
+    "dog": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
+   "id": "28181267d8ab",
+   "name": "메리다카페",
+   "address": "경기 고양시 일산동구 일산로135번길 14-17 1층",
+   "region": "고양시 일산동구",
+   "lat": 37.649381,
+   "lng": 126.79193,
+   "oneLiner": "반려견과 크리스마스를 즐기는 일산의 카페",
+   "tags": {
+    "date": 1,
+    "dog": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
   },
   {
    "id": "8e733271256a",
@@ -2022,6 +2377,21 @@
    "lastMentioned": "2026-05"
   },
   {
+   "id": "3858eeb42c0b",
+   "name": "민들레울",
+   "address": "경기도 포천시 소흘읍 죽엽산로 604-31",
+   "region": "포천시",
+   "lat": 37.781273,
+   "lng": 127.162499,
+   "oneLiner": "코스로 나오는 퓨전 한정식을 먹는 포천 고모리의 식당",
+   "tags": {
+    "kids": 2,
+    "parents": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-10"
+  },
+  {
    "id": "7f7847134989",
    "name": "밀과 보리",
    "address": "서울 종로구 창덕궁1길 32-1",
@@ -2076,6 +2446,20 @@
    },
    "recentCount": 1,
    "lastMentioned": "2026-03"
+  },
+  {
+   "id": "5fce8ee33486",
+   "name": "반복하우스",
+   "address": "서울 송파구 백제고분로45길 3-18 지하1층",
+   "region": "송파구",
+   "lat": 37.508552,
+   "lng": 127.11023,
+   "oneLiner": "아늑한 크리스마스 분위기의 송파 카페",
+   "tags": {
+    "dog": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
   },
   {
    "id": "aab7733127d2",
@@ -2222,6 +2606,21 @@
    "lastMentioned": "2026-03"
   },
   {
+   "id": "7a61ffaf07f0",
+   "name": "보타니카바이선리",
+   "address": "경기 고양시 일산동구 일산로372번길 32 1층",
+   "region": "고양시 일산동구",
+   "lat": 37.668827,
+   "lng": 126.783885,
+   "oneLiner": "반려견과 연말 분위기를 즐기는 일산의 카페",
+   "tags": {
+    "date": 1,
+    "dog": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
    "id": "b6cf3ee414c2",
    "name": "본지르르 성수",
    "address": "서울 성동구 광나루로4가길 13",
@@ -2277,6 +2676,25 @@
    },
    "recentCount": 1,
    "lastMentioned": "2026-08"
+  },
+  {
+   "id": "0b14425b6c86",
+   "name": "불꽃투어 크루즈",
+   "address": "서울 영등포구 여의도한강공원길 231",
+   "region": "영등포구",
+   "lat": 37.529578,
+   "lng": 126.933703,
+   "oneLiner": "여의도~월드컵대교 구간을 도는 연말 불꽃투어 크루즈",
+   "tags": {
+    "kids": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12",
+   "event": {
+    "kind": "festival",
+    "start": "2026-12-31",
+    "end": "2026-12-31"
+   }
   },
   {
    "id": "639460267965",
@@ -2363,6 +2781,20 @@
    "lastMentioned": "2026-01"
   },
   {
+   "id": "ed3894bcb455",
+   "name": "빌라.1990",
+   "address": "서울 성동구 둘레9길 17 2층",
+   "region": "성동구",
+   "lat": 37.537758,
+   "lng": 127.051006,
+   "oneLiner": "빈티지 유럽풍 공간에 클래식 트리를 둔 성수 카페",
+   "tags": {
+    "dog": 3
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
    "id": "224670b231db",
    "name": "사비나 미술관",
    "address": "서울 은평구 진관1로 93",
@@ -2392,6 +2824,20 @@
    "lastMentioned": "2026-11"
   },
   {
+   "id": "a4811653aae0",
+   "name": "산마루식당",
+   "address": "경남 양산시 하북면 내원로 154",
+   "region": "양산시",
+   "lat": 35.445895,
+   "lng": 129.087782,
+   "oneLiner": "부모님과 들르기 좋은 양산 내원로의 식당",
+   "tags": {
+    "parents": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-08"
+  },
+  {
    "id": "a77697bc6b84",
    "name": "산에들에 파주본점",
    "address": "경기 파주시 탄현면 성동로 19-63",
@@ -2415,6 +2861,36 @@
    "oneLiner": "돌담 아래 동백 꽃잎이 깔리는 삼달리 꽃밭",
    "tags": {
     "dog": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
+   "id": "1286cec9b337",
+   "name": "삼상리상회",
+   "address": "경기도 양주시 장흥면 유원지로89번길 28-12",
+   "region": "양주시",
+   "lat": 37.700399,
+   "lng": 126.937679,
+   "oneLiner": "아궁이 장작 바비큐와 사진 소품 대여가 있는 양주의 촌캉스 한옥",
+   "tags": {
+    "friends": 1,
+    "kids": 2,
+    "parents": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-10"
+  },
+  {
+   "id": "c7401b20106c",
+   "name": "상남스시",
+   "address": "서울 동작구 여의대방로24길 64 1층",
+   "region": "동작구",
+   "lat": 37.498199,
+   "lng": 126.923836,
+   "oneLiner": "혼자 찾기 좋은 곳으로 꼽힌 대방동의 스시집",
+   "tags": {
+    "alone": 2
    },
    "recentCount": 1,
    "lastMentioned": "2026-12"
@@ -2448,6 +2924,25 @@
    "lastMentioned": "2026-10"
   },
   {
+   "id": "355e13629347",
+   "name": "서울탐험대",
+   "address": "서울 중구 세종대로 110",
+   "region": "중구",
+   "lat": 37.566319,
+   "lng": 126.977826,
+   "oneLiner": "미로를 따라 서울 건물과 한강 물고기를 찾는 시청 지하의 무료 전시",
+   "tags": {
+    "kids": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-11",
+   "event": {
+    "kind": "exhibition",
+    "start": "2026-11-20",
+    "end": "2027-02-28"
+   }
+  },
+  {
    "id": "26e3e6cf9aca",
    "name": "석정관",
    "address": "대구 중구 동성로4길 96",
@@ -2460,6 +2955,25 @@
    },
    "recentCount": 1,
    "lastMentioned": "2026-12"
+  },
+  {
+   "id": "287b09a3df1f",
+   "name": "선라이즈 크루즈",
+   "address": "서울 영등포구 여의도한강공원길 231",
+   "region": "영등포구",
+   "lat": 37.529578,
+   "lng": 126.933703,
+   "oneLiner": "새해 첫날 한강 위로 뜨는 해를 보는 여의도 출발 크루즈",
+   "tags": {
+    "kids": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12",
+   "event": {
+    "kind": "festival",
+    "start": "2027-01-01",
+    "end": "2027-01-01"
+   }
   },
   {
    "id": "bce9bc7f65de",
@@ -2548,6 +3062,20 @@
    "lastMentioned": "2026-09"
   },
   {
+   "id": "cbf311d8a017",
+   "name": "소넷",
+   "address": "서울 강남구 선릉로157길 33 3층",
+   "region": "강남구",
+   "lat": 37.526293,
+   "lng": 127.03705,
+   "oneLiner": "혼자 예약해 근사한 한 끼를 즐기기 좋은 신사동 다이닝",
+   "tags": {
+    "alone": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
    "id": "23ca05480803",
    "name": "소문난바지락칼국수",
    "address": "서울특별시 강남구 삼성로 321",
@@ -2592,6 +3120,20 @@
    "lastMentioned": "2026-11"
   },
   {
+   "id": "63d95b1b8684",
+   "name": "소바쥬",
+   "address": "서울 강남구 강남대로152길 65 3층",
+   "region": "강남구",
+   "lat": 37.518963,
+   "lng": 127.024332,
+   "oneLiner": "혼밥 다이닝으로 꼽힌 신사동의 레스토랑",
+   "tags": {
+    "alone": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
    "id": "af098de0b569",
    "name": "소월길 밀영",
    "address": "서울 용산구 두텁바위로35길 2 2층",
@@ -2618,6 +3160,21 @@
    },
    "recentCount": 1,
    "lastMentioned": "2026-09"
+  },
+  {
+   "id": "1706bc23b2b2",
+   "name": "소풍을파는가게",
+   "address": "인천 서해구 청라라임로138번길 11-1",
+   "region": "서해구",
+   "lat": 37.539895,
+   "lng": 126.654645,
+   "oneLiner": "예약제로 반려견과 크리스마스 사진을 찍는 청라의 가게",
+   "tags": {
+    "date": 1,
+    "dog": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
   },
   {
    "id": "b1b51dc38d50",
@@ -2718,6 +3275,20 @@
    "lastMentioned": "2026-12"
   },
   {
+   "id": "91e6a0d7a46c",
+   "name": "숲속의제빵소",
+   "address": "경기 포천시 신북면 틀못이길 29",
+   "region": "포천시",
+   "lat": 37.920631,
+   "lng": 127.223742,
+   "oneLiner": "강아지와 가기 좋은 포천 숲속의 베이커리 카페",
+   "tags": {
+    "dog": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
    "id": "1542d761c87b",
    "name": "스노우피크 카페 앤 다이닝",
    "address": "경기도 용인시 처인구 포곡읍 에버랜드로 388",
@@ -2760,18 +3331,18 @@
    "lastMentioned": "2026-09"
   },
   {
-   "id": "4672a81792bf",
-   "name": "스웨이커피스테이션",
-   "address": "서울 서대문구 연희로11길 61",
-   "region": "서대문구",
-   "lat": 37.568967,
-   "lng": 126.928563,
-   "oneLiner": "연희동, 대형견도 실내에 함께 들어가는 카페",
+   "id": "a633353f1762",
+   "name": "스시 미나미",
+   "address": "서울 강남구 학동로 401 금하빌딩 B1",
+   "region": "강남구",
+   "lat": 37.517642,
+   "lng": 127.041672,
+   "oneLiner": "혼밥하기 좋은 곳으로 꼽힌 청담동의 스시집",
    "tags": {
-    "dog": 2
+    "alone": 2
    },
    "recentCount": 1,
-   "lastMentioned": "2026-11"
+   "lastMentioned": "2026-12"
   },
   {
    "id": "58d4a54a54ae",
@@ -2828,6 +3399,20 @@
    },
    "recentCount": 1,
    "lastMentioned": "2026-03"
+  },
+  {
+   "id": "1721aa63b80a",
+   "name": "시몬스 테라스",
+   "address": "경기 이천시 모가면 사실로 988",
+   "region": "이천시",
+   "lat": 37.197656,
+   "lng": 127.446346,
+   "oneLiner": "낮에도 밤에도 대형 트리를 볼 수 있는 이천의 복합 공간",
+   "tags": {
+    "dog": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
   },
   {
    "id": "95c7f15185db",
@@ -3029,6 +3614,21 @@
    "lastMentioned": "2026-07"
   },
   {
+   "id": "c5edf691ec7a",
+   "name": "아코리",
+   "address": "경기 파주시 가람로21번길 26-8 1층",
+   "region": "파주시",
+   "lat": 37.735078,
+   "lng": 126.752744,
+   "oneLiner": "반려견과 연말을 보내기 좋은 파주의 카페",
+   "tags": {
+    "date": 1,
+    "dog": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
    "id": "cc4dc753a761",
    "name": "안덕",
    "address": "서울 종로구 자하문로17길 18",
@@ -3041,6 +3641,20 @@
    },
    "recentCount": 1,
    "lastMentioned": "2026-01"
+  },
+  {
+   "id": "5e4cba1852f9",
+   "name": "안동보리밥",
+   "address": "부산 기장군 기장읍 동암1길 5",
+   "region": "기장군",
+   "lat": 35.196516,
+   "lng": 129.222853,
+   "oneLiner": "부모님 모시고 가기 좋은 기장읍 보리밥집",
+   "tags": {
+    "parents": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-08"
   },
   {
    "id": "f3517c8f9377",
@@ -3086,6 +3700,50 @@
    "lastMentioned": "2026-11"
   },
   {
+   "id": "efc43129aba7",
+   "name": "야자수캠핑바베큐",
+   "address": "경기 김포시 발산로 9",
+   "region": "김포시",
+   "lat": 37.664451,
+   "lng": 126.674889,
+   "oneLiner": "매점에서 고기를 사서 몸만 가도 되는 김포의 캠핑 바비큐장",
+   "tags": {
+    "friends": 1,
+    "kids": 2,
+    "parents": 1
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
+   "id": "4e0d3b491301",
+   "name": "야키토리 키유",
+   "address": "서울 마포구 도화4길 31 1층",
+   "region": "마포구",
+   "lat": 37.540606,
+   "lng": 126.951537,
+   "oneLiner": "혼밥하기 좋은 곳으로 꼽힌 마포의 야키토리집",
+   "tags": {
+    "alone": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
+   "id": "d94137ccd4bc",
+   "name": "어가길베이커리",
+   "address": "경기 포천시 군내면 어가길 72 A동 1층",
+   "region": "포천시",
+   "lat": 37.879408,
+   "lng": 127.196008,
+   "oneLiner": "강아지와 크리스마스를 보내기 좋은 포천의 베이커리 카페",
+   "tags": {
+    "dog": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
    "id": "25a9061e2263",
    "name": "어나더사이드",
    "address": "서울특별시 강서구 강서로 318",
@@ -3126,6 +3784,36 @@
    },
    "recentCount": 1,
    "lastMentioned": "2025-12"
+  },
+  {
+   "id": "b6437936077c",
+   "name": "어페어커피",
+   "address": "서울 성동구 성수이로6길 11 1층",
+   "region": "성동구",
+   "lat": 37.536693,
+   "lng": 127.055045,
+   "oneLiner": "입구를 초록 가랜드로 꾸민 성수 카페",
+   "tags": {
+    "date": 1,
+    "dog": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
+   "id": "8397812a8751",
+   "name": "언라인",
+   "address": "서울 성동구 성수이로16길 46 1층",
+   "region": "성동구",
+   "lat": 37.539672,
+   "lng": 127.061237,
+   "oneLiner": "빨간 트리 장식이 화려한 성수 카페",
+   "tags": {
+    "date": 1,
+    "dog": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
   },
   {
    "id": "10311203a5cc",
@@ -3199,6 +3887,34 @@
    "lastMentioned": "2026-11"
   },
   {
+   "id": "4b2a6c614c19",
+   "name": "오니바",
+   "address": "서울 강남구 도산대로75길 15 B1층",
+   "region": "강남구",
+   "lat": 37.525191,
+   "lng": 127.045715,
+   "oneLiner": "혼자서도 즐기기 좋은 곳으로 꼽힌 청담동 다이닝",
+   "tags": {
+    "alone": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
+   "id": "0541392a9676",
+   "name": "오든",
+   "address": "경남 창원시 진해구 신항4로 42-27",
+   "region": "창원시 진해구",
+   "lat": 35.087228,
+   "lng": 128.821387,
+   "oneLiner": "부모님과 연말에 가기 좋은 곳으로 꼽힌 진해 신항의 가게",
+   "tags": {
+    "parents": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
    "id": "47b80cd3ef7b",
    "name": "오르노 서울역점",
    "address": "서울 중구 한강대로 405",
@@ -3211,6 +3927,21 @@
    },
    "recentCount": 1,
    "lastMentioned": "2026-11"
+  },
+  {
+   "id": "944d539fa305",
+   "name": "오르노 성수점",
+   "address": "서울 성동구 뚝섬로17가길 49 1층",
+   "region": "성동구",
+   "lat": 37.540809,
+   "lng": 127.058907,
+   "oneLiner": "대형 트리 앞에서 강아지와 저녁을 먹는 성수의 피자집",
+   "tags": {
+    "date": 1,
+    "dog": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
   },
   {
    "id": "6be3e8d72d3a",
@@ -3295,6 +4026,20 @@
    "lastMentioned": "2026-12"
   },
   {
+   "id": "b40454ac21e3",
+   "name": "왼손 우동짜장탕수육",
+   "address": "서울 동대문구 이문로 61 1층",
+   "region": "동대문구",
+   "lat": 37.592887,
+   "lng": 127.057634,
+   "oneLiner": "짜장면·우동이 3천 원인 회기역 근처 중국집",
+   "tags": {
+    "alone": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
    "id": "ce7e2403e431",
    "name": "용광쭈꾸미",
    "address": "서울 중구 충무로5길 2",
@@ -3349,6 +4094,20 @@
    },
    "recentCount": 1,
    "lastMentioned": "2026-11"
+  },
+  {
+   "id": "ebf9b7396077",
+   "name": "우모크",
+   "address": "서울 강남구 언주로170길 22 지하 2층",
+   "region": "강남구",
+   "lat": 37.526609,
+   "lng": 127.035432,
+   "oneLiner": "혼밥 다이닝으로 꼽힌 신사동의 레스토랑",
+   "tags": {
+    "alone": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
   },
   {
    "id": "47adf3644da0",
@@ -3519,6 +4278,21 @@
    "lastMentioned": "2026-12"
   },
   {
+   "id": "d12d63af55c9",
+   "name": "이리데센트",
+   "address": "서울 성동구 서울숲4길 20-1 1층",
+   "region": "성동구",
+   "lat": 37.547158,
+   "lng": 127.04316,
+   "oneLiner": "트리 옆에서 강아지와 쉬어 가기 좋은 서울숲 카페",
+   "tags": {
+    "date": 1,
+    "dog": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
    "id": "be28b155560e",
    "name": "이보커",
    "address": "제주특별자치도 서귀포시 안덕면 서광사수동로20번길 17",
@@ -3545,6 +4319,20 @@
    },
    "recentCount": 1,
    "lastMentioned": "2025-12"
+  },
+  {
+   "id": "b658aa198312",
+   "name": "일등가",
+   "address": "부산 기장군 기장읍 기장해안로 266",
+   "region": "기장군",
+   "lat": 35.198211,
+   "lng": 129.224227,
+   "oneLiner": "부모님 모시고 가기 좋은 기장 해안로의 식당",
+   "tags": {
+    "parents": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-08"
   },
   {
    "id": "678cace16e8a",
@@ -3703,6 +4491,20 @@
    "lastMentioned": "2026-12"
   },
   {
+   "id": "cbc80d6ddfcd",
+   "name": "정식당",
+   "address": "부산 기장군 정관읍 용수로 83",
+   "region": "기장군",
+   "lat": 35.328929,
+   "lng": 129.173122,
+   "oneLiner": "부모님 모시고 가기 좋은 곳으로 꼽힌 정관읍 식당",
+   "tags": {
+    "parents": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-08"
+  },
+  {
    "id": "47a6642ec582",
    "name": "조양관한정식 강남본점",
    "address": "서울 서초구 서초대로74길 29",
@@ -3773,6 +4575,21 @@
    "lastMentioned": "2026-12"
   },
   {
+   "id": "2917fdf2b6ef",
+   "name": "천상가옥",
+   "address": "서울 성동구 성수이로14길 14 A동 3층",
+   "region": "성동구",
+   "lat": 37.541413,
+   "lng": 127.056904,
+   "oneLiner": "조명을 두른 테라스가 있는 성수 카페",
+   "tags": {
+    "date": 1,
+    "dog": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
    "id": "718955420269",
    "name": "청담나인",
    "address": "서울 강남구 삼성로 634 B1",
@@ -3799,6 +4616,21 @@
    },
    "recentCount": 1,
    "lastMentioned": "2026-04"
+  },
+  {
+   "id": "9da230b8965f",
+   "name": "초코앤멜로우",
+   "address": "경기 고양시 일산동구 산두로 67 1층",
+   "region": "고양시 일산동구",
+   "lat": 37.664258,
+   "lng": 126.788137,
+   "oneLiner": "반려견과 들르기 좋은 일산의 디저트 카페",
+   "tags": {
+    "date": 1,
+    "dog": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
   },
   {
    "id": "41f20151e3d1",
@@ -4040,6 +4872,21 @@
    "lastMentioned": "2026-12"
   },
   {
+   "id": "e8df26bea9f6",
+   "name": "카페랭리",
+   "address": "경기 고양시 일산동구 일산로380번길 5-13 1층",
+   "region": "고양시 일산동구",
+   "lat": 37.669625,
+   "lng": 126.781615,
+   "oneLiner": "반려견과 크리스마스 사진을 남기기 좋은 일산의 카페",
+   "tags": {
+    "date": 1,
+    "dog": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
    "id": "55041e1277af",
    "name": "카페야벳",
    "address": "서울 성북구 화랑로 90-20 1층",
@@ -4140,6 +4987,22 @@
    "lastMentioned": "2026-12"
   },
   {
+   "id": "07b2a1aca877",
+   "name": "코스모스 부산",
+   "address": "부산 남구 남동천로 128",
+   "region": "남구",
+   "lat": 35.148146,
+   "lng": 129.064358,
+   "oneLiner": "타락죽으로 시작하는 코스 요리를 내는 부산 남구의 한식 코스집",
+   "tags": {
+    "friends": 1,
+    "kids": 1,
+    "parents": 3
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
    "id": "c2a3119a4adc",
    "name": "코시아커피 약수점",
    "address": "서울 중구 다산로16길 38",
@@ -4197,6 +5060,35 @@
    "lastMentioned": "2026-03"
   },
   {
+   "id": "c35d9b4dae48",
+   "name": "코지맨션",
+   "address": "경기 군포시 번영로557번길 26-6 1층",
+   "region": "군포시",
+   "lat": 37.36128,
+   "lng": 126.936933,
+   "oneLiner": "반려견과 크리스마스 사진을 찍기 좋은 군포의 카페",
+   "tags": {
+    "date": 1,
+    "dog": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
+   "id": "b67049d47b8c",
+   "name": "콘피에르",
+   "address": "서울 중구 세종대로 14 그랜드센트럴 지하 2층",
+   "region": "중구",
+   "lat": 37.557831,
+   "lng": 126.974411,
+   "oneLiner": "혼밥 다이닝으로 꼽힌 서울역 앞 그랜드센트럴의 레스토랑",
+   "tags": {
+    "alone": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
    "id": "26e609ff2cb1",
    "name": "콘피에르 셀렉션 롯데월드몰점",
    "address": "서울특별시 송파구 올림픽로 300",
@@ -4252,6 +5144,25 @@
    },
    "recentCount": 1,
    "lastMentioned": "2026-12"
+  },
+  {
+   "id": "f61a6b6f230d",
+   "name": "크리스마스이브 불꽃 크루즈",
+   "address": "서울 영등포구 여의도한강공원길 231",
+   "region": "영등포구",
+   "lat": 37.529578,
+   "lng": 126.933703,
+   "oneLiner": "여의도에서 출항해 방화대교 불꽃쇼를 배 위에서 보는 크리스마스이브 크루즈",
+   "tags": {
+    "kids": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12",
+   "event": {
+    "kind": "festival",
+    "start": "2026-12-24",
+    "end": "2026-12-24"
+   }
   },
   {
    "id": "2443e25633cc",
@@ -4355,6 +5266,20 @@
    "lastMentioned": "2026-12"
   },
   {
+   "id": "3456b552e89a",
+   "name": "트리인블루",
+   "address": "경남 밀양시 단장면 표충로 176-9",
+   "region": "밀양시",
+   "lat": 35.512474,
+   "lng": 128.858366,
+   "oneLiner": "11~12월 평일에 강아지와 갈 수 있는 밀양의 크리스마스 카페",
+   "tags": {
+    "dog": 3
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
    "id": "7f2f4a3b7721",
    "name": "트릴로지합정",
    "address": "서울 마포구 희우정로 19 지층",
@@ -4451,6 +5376,20 @@
    },
    "recentCount": 1,
    "lastMentioned": "2026-10"
+  },
+  {
+   "id": "94b10d4798fb",
+   "name": "패티드",
+   "address": "서울 강남구 강남대로122길 56 2층",
+   "region": "강남구",
+   "lat": 37.50915,
+   "lng": 127.027314,
+   "oneLiner": "강아지 메뉴와 소품을 함께 파는 강남의 반려견 동반 식당",
+   "tags": {
+    "dog": 3
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
   },
   {
    "id": "df932c2434d2",
@@ -4593,6 +5532,20 @@
    "lastMentioned": "2026-12"
   },
   {
+   "id": "1498bb157f29",
+   "name": "프렌즈앤야드",
+   "address": "서울 성동구 연무장15길 11 에스팩토리 B동 1층 125호",
+   "region": "성동구",
+   "lat": 37.542818,
+   "lng": 127.058908,
+   "oneLiner": "강아지와 따뜻한 브런치를 즐기는 성수동 카페",
+   "tags": {
+    "dog": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
    "id": "7c5987e6f30d",
    "name": "프렛커피 밤리단길점",
    "address": "경기 고양시 일산동구 일산로 442",
@@ -4689,6 +5642,34 @@
    },
    "recentCount": 1,
    "lastMentioned": "2026-10"
+  },
+  {
+   "id": "ad98ae10f254",
+   "name": "피핀커피로스터스",
+   "address": "서울 강서구 마곡중앙로 161-1 캐슬파크 217호",
+   "region": "강서구",
+   "lat": 37.567889,
+   "lng": 126.827461,
+   "oneLiner": "대형견도 실내에 함께 들어가는 마곡나루역 디저트 카페",
+   "tags": {
+    "dog": 3
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
+   "id": "d82b562ffea2",
+   "name": "픽턴",
+   "address": "서울 송파구 송파대로43길 9 지층",
+   "region": "송파구",
+   "lat": 37.503834,
+   "lng": 127.106898,
+   "oneLiner": "화이트 피크가 대표 메뉴인 석촌역 근처 애견 동반 카페",
+   "tags": {
+    "dog": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
   },
   {
    "id": "6965fef4faa1",
@@ -4959,6 +5940,20 @@
    "lastMentioned": "2026-11"
   },
   {
+   "id": "861c23e331a4",
+   "name": "흙시루",
+   "address": "부산 기장군 차성로451번길 28",
+   "region": "기장군",
+   "lat": 35.256806,
+   "lng": 129.216676,
+   "oneLiner": "부모님과 가기 좋은 곳으로 꼽힌 기장 차성로의 식당",
+   "tags": {
+    "parents": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
    "id": "bd04da6c5636",
    "name": "히든백야드",
    "address": "경기 하남시 미사동로 102 1층",
@@ -5056,20 +6051,6 @@
    },
    "recentCount": 0,
    "lastMentioned": "2025-12"
-  },
-  {
-   "id": "4e0311a44e44",
-   "name": "로우앵글클럽",
-   "address": "서울 강동구 천중로 32",
-   "region": "강동구",
-   "lat": 37.54537,
-   "lng": 127.125266,
-   "oneLiner": "강아지 손님 이름을 불러 주는 강동구의 애견동반 카페",
-   "tags": {
-    "dog": 3
-   },
-   "recentCount": 0,
-   "lastMentioned": "2026-12"
   },
   {
    "id": "8ee077a6f7e0",
@@ -5228,6 +6209,20 @@
    },
    "recentCount": 0,
    "lastMentioned": "2025-12"
+  },
+  {
+   "id": "9d272c8f3f33",
+   "name": "송평익스프레스",
+   "address": "서울 중구 마장로 95 1층 109호",
+   "region": "중구",
+   "lat": 37.568644,
+   "lng": 127.020397,
+   "oneLiner": "수산물 무역사가 직영하는 황학동의 장어·낙지 덮밥집",
+   "tags": {
+    "alone": 1
+   },
+   "recentCount": 0,
+   "lastMentioned": "2026-12"
   },
   {
    "id": "7244142e9e58",
@@ -5445,20 +6440,6 @@
    "lastMentioned": "2026-12"
   },
   {
-   "id": "07b2a1aca877",
-   "name": "코스모스 부산",
-   "address": "부산 남구 남동천로 128",
-   "region": "남구",
-   "lat": 35.148146,
-   "lng": 129.064358,
-   "oneLiner": "타락죽으로 시작하는 코스 요리를 내는 부산 남구의 한식 코스집",
-   "tags": {
-    "parents": 2
-   },
-   "recentCount": 0,
-   "lastMentioned": "2026-06"
-  },
-  {
    "id": "ded3f12dd5c0",
    "name": "탑골공원(고깃집)",
    "address": "서울 종로구 수표로 111 1층",
@@ -5517,6 +6498,21 @@
    "oneLiner": "라멘과 덮밥을 파는 건대입구의 일본 가정식집",
    "tags": {
     "alone": 2
+   },
+   "recentCount": 0,
+   "lastMentioned": "2026-12"
+  },
+  {
+   "id": "de8ec733bd57",
+   "name": "호가회전훠궈 신촌점",
+   "address": "서울 서대문구 명물길 6 2층 201호",
+   "region": "서대문구",
+   "lat": 37.557313,
+   "lng": 126.937402,
+   "oneLiner": "회전 레일에서 재료를 골라 1인 냄비로 먹는 신촌 무한리필 훠궈집",
+   "tags": {
+    "alone": 2,
+    "friends": 1
    },
    "recentCount": 0,
    "lastMentioned": "2026-12"
