@@ -1,7 +1,23 @@
 {
  "generatedAt": "2026-12-22",
- "coordSource": "소상공인시장진흥공단 상가(상권)정보 2026-09",
+ "coordSource": "소상공인시장진흥공단 상가(상권)정보 2026-09 / 행정안전부 도로명주소 위치정보요약DB 2026-11",
  "places": [
+  {
+   "id": "f1b42005e26c",
+   "name": "봉주르 팔당",
+   "address": "경기 남양주시 조안면 다산로 478-56",
+   "region": "남양주시",
+   "lat": 37.525352,
+   "lng": 127.287787,
+   "oneLiner": "북한강이 보이는 야외 정원을 크리스마스로 꾸민 남양주의 카페",
+   "tags": {
+    "date": 1,
+    "kids": 2,
+    "dog": 3
+   },
+   "recentCount": 5,
+   "lastMentioned": "2026-12"
+  },
   {
    "id": "bd9fbe7f69e6",
    "name": "필담",
@@ -188,6 +204,20 @@
    "oneLiner": "혼카페 목록에 오른 중구 카페",
    "tags": {
     "alone": 2
+   },
+   "recentCount": 2,
+   "lastMentioned": "2026-12"
+  },
+  {
+   "id": "81919a730222",
+   "name": "고산월",
+   "address": "경기 용인시 처인구 남사읍 서촌로 22",
+   "region": "용인시 처인구",
+   "lat": 37.135138,
+   "lng": 127.13125,
+   "oneLiner": "칸막이 좌식 자리와 평상, 아기의자가 있는 용인 카페",
+   "tags": {
+    "kids": 3
    },
    "recentCount": 2,
    "lastMentioned": "2026-12"
@@ -434,6 +464,20 @@
    "lastMentioned": "2026-12"
   },
   {
+   "id": "1c4f0dd50f05",
+   "name": "선잠",
+   "address": "서울 성북구 성북로 156 1층",
+   "region": "성북구",
+   "lat": 37.594501,
+   "lng": 126.992497,
+   "oneLiner": "혼카페 목록에 오른 성북구 카페",
+   "tags": {
+    "alone": 2
+   },
+   "recentCount": 2,
+   "lastMentioned": "2026-12"
+  },
+  {
    "id": "0b5b3a26a389",
    "name": "센티멘트",
    "address": "서울 서대문구 연희맛로 17-14 2층",
@@ -582,6 +626,20 @@
    "lat": 37.582871,
    "lng": 126.981263,
    "oneLiner": "혼카페 목록에 오른 종로구 카페",
+   "tags": {
+    "alone": 2
+   },
+   "recentCount": 2,
+   "lastMentioned": "2026-12"
+  },
+  {
+   "id": "45acfc883a4b",
+   "name": "커피문화사",
+   "address": "서울 강북구 노해로32길 32 1층",
+   "region": "강북구",
+   "lat": 37.644241,
+   "lng": 127.025214,
+   "oneLiner": "혼카페 목록에 오른 강북구 카페",
    "tags": {
     "alone": 2
    },
@@ -933,6 +991,20 @@
    "tags": {
     "date": 1,
     "dog": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
+   "id": "6eae894ed8f4",
+   "name": "고양어린이박물관",
+   "address": "경기 고양시 덕양구 화중로 26",
+   "region": "고양시 덕양구",
+   "lat": 37.629207,
+   "lng": 126.831063,
+   "oneLiner": "만들기·물놀이·몸놀이 공간을 갖춘 고양의 어린이 박물관",
+   "tags": {
+    "kids": 3
    },
    "recentCount": 1,
    "lastMentioned": "2026-12"
@@ -2606,6 +2678,20 @@
    "lastMentioned": "2026-03"
   },
   {
+   "id": "1bdf7e0dba9b",
+   "name": "보몽드",
+   "address": "부산 기장군 장안읍 구기길 19-7",
+   "region": "기장군",
+   "lat": 35.334716,
+   "lng": 129.268153,
+   "oneLiner": "부모님과 가기 좋은 곳으로 꼽힌 장안읍 가게",
+   "tags": {
+    "parents": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-08"
+  },
+  {
    "id": "7a61ffaf07f0",
    "name": "보타니카바이선리",
    "address": "경기 고양시 일산동구 일산로372번길 32 1층",
@@ -2941,6 +3027,20 @@
     "start": "2026-11-20",
     "end": "2027-02-28"
    }
+  },
+  {
+   "id": "e38891146355",
+   "name": "서울형 키즈카페 방학1동 2호점",
+   "address": "서울 도봉구 도당로 70 쏘네하임 103동 1층",
+   "region": "도봉구",
+   "lat": 37.664187,
+   "lng": 127.0353,
+   "oneLiner": "숲속 놀이터처럼 꾸민 0~4세 대상 도봉구 공공 키즈카페",
+   "tags": {
+    "kids": 3
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
   },
   {
    "id": "26e3e6cf9aca",
@@ -3816,6 +3916,20 @@
    "lastMentioned": "2026-12"
   },
   {
+   "id": "ee58f7b90cf5",
+   "name": "언캐니",
+   "address": "경기 김포시 대곶면 대명항로 726-23",
+   "region": "김포시",
+   "lat": 37.63712,
+   "lng": 126.545603,
+   "oneLiner": "아기의자와 키즈메뉴가 있는 김포 대명항 근처의 카페",
+   "tags": {
+    "kids": 3
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
    "id": "10311203a5cc",
    "name": "엄지공주",
    "address": "서울 용산구 한강대로52길 26",
@@ -4054,6 +4168,20 @@
    "lastMentioned": "2025-12"
   },
   {
+   "id": "4e741780f768",
+   "name": "용산 기찻길(백빈건널목)",
+   "address": "서울 용산구 한강대로7길 23-15",
+   "region": "용산구",
+   "lat": 37.524207,
+   "lng": 126.961209,
+   "oneLiner": "기차가 지나는 오래된 건널목, 사진 찍기 좋은 골목",
+   "tags": {
+    "date": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-10"
+  },
+  {
    "id": "0ef639af9e40",
    "name": "용산 어린이 정원",
    "address": "서울 용산구 한강대로38길 21",
@@ -4264,6 +4392,34 @@
    "lastMentioned": "2026-04"
   },
   {
+   "id": "6d257dbf7ce3",
+   "name": "은평구립도서관",
+   "address": "서울특별시 은평구 통일로78가길 13-84",
+   "region": "은평구",
+   "lat": 37.619071,
+   "lng": 126.927886,
+   "oneLiner": "입장료 없이 조용히 들르는 은평의 도서관",
+   "tags": {
+    "date": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
+   "id": "019fecaf169a",
+   "name": "은평한옥마을",
+   "address": "서울 은평구 연서로50길 7-10",
+   "region": "은평구",
+   "lat": 37.641318,
+   "lng": 126.93923,
+   "oneLiner": "한옥 사이를 걸으며 산책하는 은평의 마을",
+   "tags": {
+    "date": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
    "id": "4c88999e70b3",
    "name": "이띵룸",
    "address": "서울특별시 종로구 창경궁로 242",
@@ -4333,6 +4489,20 @@
    },
    "recentCount": 1,
    "lastMentioned": "2026-08"
+  },
+  {
+   "id": "7c69b461fd65",
+   "name": "일인용 1P",
+   "address": "서울 종로구 필운대로 33-1",
+   "region": "종로구",
+   "lat": 37.57906,
+   "lng": 126.968687,
+   "oneLiner": "",
+   "tags": {
+    "alone": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-02"
   },
   {
    "id": "678cace16e8a",
@@ -4517,6 +4687,20 @@
    },
    "recentCount": 1,
    "lastMentioned": "2026-04"
+  },
+  {
+   "id": "876aaffddebc",
+   "name": "주052",
+   "address": "서울 종로구 율곡로 44-12 1층",
+   "region": "종로구",
+   "lat": 37.575401,
+   "lng": 126.984548,
+   "oneLiner": "혼자 들르기 좋은 곳으로 꼽힌 안국동의 다이닝",
+   "tags": {
+    "alone": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
   },
   {
    "id": "c362a288c48e",
@@ -5132,6 +5316,20 @@
    "lastMentioned": "2026-09"
   },
   {
+   "id": "7a3721db9e09",
+   "name": "콩치노 콩크리트",
+   "address": "경기도 파주시 탄현면 새오리로161번길 17",
+   "region": "파주시",
+   "lat": 37.796787,
+   "lng": 126.686379,
+   "oneLiner": "",
+   "tags": {
+    "alone": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-09"
+  },
+  {
    "id": "4c13ac1543a2",
    "name": "쿠우쿠우 연신내점",
    "address": "서울 은평구 통일로 856 메트로타워 6층",
@@ -5586,6 +5784,21 @@
    },
    "recentCount": 1,
    "lastMentioned": "2026-12"
+  },
+  {
+   "id": "48a587ddfcb6",
+   "name": "피노카페 천안",
+   "address": "충남 천안시 동남구 풍세면 휴양림길 99-23",
+   "region": "천안시 동남구",
+   "lat": 36.729059,
+   "lng": 127.092532,
+   "oneLiner": "연말에 큰 트리를 세우는 반려견 동반 카페",
+   "tags": {
+    "date": 1,
+    "dog": 3
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-11"
   },
   {
    "id": "2b7d64042bfe",
@@ -6440,6 +6653,23 @@
    "lastMentioned": "2026-12"
   },
   {
+   "id": "f5fd26b49954",
+   "name": "캠핑바베큐워라벨",
+   "address": "경기 파주시 탄현면 새오리로 30-3",
+   "region": "파주시",
+   "lat": 37.788286,
+   "lng": 126.688384,
+   "oneLiner": "프라이빗 방갈로에서 강변 노을과 불멍을 즐기는 파주의 캠핑 바비큐장",
+   "tags": {
+    "date": 1,
+    "friends": 2,
+    "parents": 2,
+    "dog": 1
+   },
+   "recentCount": 0,
+   "lastMentioned": "2026-12"
+  },
+  {
    "id": "ded3f12dd5c0",
    "name": "탑골공원(고깃집)",
    "address": "서울 종로구 수표로 111 1층",
@@ -6501,6 +6731,20 @@
    },
    "recentCount": 0,
    "lastMentioned": "2026-12"
+  },
+  {
+   "id": "48f112fa501e",
+   "name": "헤세의정원",
+   "address": "경기 양주시 장흥면 호국로 550번길 107",
+   "region": "양주시",
+   "lat": 37.716394,
+   "lng": 126.980264,
+   "oneLiner": "",
+   "tags": {
+    "parents": 2
+   },
+   "recentCount": 0,
+   "lastMentioned": "2026-05"
   },
   {
    "id": "de8ec733bd57",
