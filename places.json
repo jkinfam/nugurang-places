@@ -455,6 +455,21 @@
    "lastMentioned": "2026-12"
   },
   {
+   "id": "9a5ebf2b9238",
+   "name": "레스케이프 팔레드 신",
+   "address": "서울 중구 퇴계로 67 레스케이프 호텔 6층",
+   "region": "중구",
+   "lat": 37.559734,
+   "lng": 126.979526,
+   "oneLiner": "아기의자와 기저귀갈이대가 있는 호텔 6층 코스 식당",
+   "tags": {
+    "friends": 2,
+    "kids": 3
+   },
+   "recentCount": 2,
+   "lastMentioned": "2026-12"
+  },
+  {
    "id": "7fd55878548b",
    "name": "마하한남",
    "address": "서울 용산구 서빙고로91나길 85 4층",
@@ -3407,20 +3422,6 @@
    },
    "recentCount": 1,
    "lastMentioned": "2026-11"
-  },
-  {
-   "id": "9a5ebf2b9238",
-   "name": "레스케이프 팔레드 신",
-   "address": "서울 중구 퇴계로 67 레스케이프 호텔 6층",
-   "region": "중구",
-   "lat": 37.559734,
-   "lng": 126.979526,
-   "oneLiner": "아기의자와 기저귀갈이대가 있는 호텔 6층 코스 식당",
-   "tags": {
-    "kids": 3
-   },
-   "recentCount": 1,
-   "lastMentioned": "2026-09"
   },
   {
    "id": "e89fc5100ba7",
@@ -10144,20 +10145,6 @@
    "oneLiner": "11~12월 평일에 강아지와 갈 수 있는 밀양의 크리스마스 카페",
    "tags": {
     "dog": 3
-   },
-   "recentCount": 1,
-   "lastMentioned": "2026-12"
-  },
-  {
-   "id": "bb365d623a4c",
-   "name": "티살롱 바이 팔레드 신",
-   "address": "서울 중구 퇴계로 67",
-   "region": "중구",
-   "lat": 37.559734,
-   "lng": 126.979526,
-   "oneLiner": "붉은 벨벳 살롱에서 티세트를 내는 호텔 6층 티룸",
-   "tags": {
-    "friends": 2
    },
    "recentCount": 1,
    "lastMentioned": "2026-12"
