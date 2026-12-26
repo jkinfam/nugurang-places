@@ -50,6 +50,21 @@
    "lastMentioned": "2026-12"
   },
   {
+   "id": "eb9d1a7845b7",
+   "name": "villa.1990",
+   "address": "서울 성동구 둘레9길 17 2층",
+   "region": "성동구",
+   "lat": 37.537758,
+   "lng": 127.051006,
+   "oneLiner": "성수에서 반려견과 실내에 함께 들어갈 수 있는 카페, 이동가방이나 개모차 필요",
+   "tags": {
+    "date": 1,
+    "dog": 3
+   },
+   "recentCount": 4,
+   "lastMentioned": "2026-12"
+  },
+  {
    "id": "9c0349d3d1f5",
    "name": "따우전드 성수점",
    "address": "서울 성동구 연무장1길 7 1층",
@@ -60,6 +75,21 @@
    "tags": {
     "date": 1,
     "dog": 3
+   },
+   "recentCount": 4,
+   "lastMentioned": "2026-12"
+  },
+  {
+   "id": "2e631cdb3e51",
+   "name": "서울식물원",
+   "address": "서울특별시 강서구 마곡동로 161",
+   "region": "강서구",
+   "lat": 37.57224,
+   "lng": 126.832919,
+   "oneLiner": "실내 온실이 있는 강서구 식물원(일부 유료)",
+   "tags": {
+    "kids": 2,
+    "parents": 2
    },
    "recentCount": 4,
    "lastMentioned": "2026-12"
@@ -77,21 +107,6 @@
     "dog": 2
    },
    "recentCount": 4,
-   "lastMentioned": "2026-12"
-  },
-  {
-   "id": "eb9d1a7845b7",
-   "name": "villa.1990",
-   "address": "서울 성동구 둘레9길 17 2층",
-   "region": "성동구",
-   "lat": 37.537758,
-   "lng": 127.051006,
-   "oneLiner": "성수에서 반려견과 실내에 함께 들어갈 수 있는 카페, 이동가방이나 개모차 필요",
-   "tags": {
-    "date": 1,
-    "dog": 3
-   },
-   "recentCount": 3,
    "lastMentioned": "2026-12"
   },
   {
@@ -738,6 +753,21 @@
    "tags": {
     "date": 2,
     "dog": 2
+   },
+   "recentCount": 2,
+   "lastMentioned": "2026-12"
+  },
+  {
+   "id": "87316d2de138",
+   "name": "아침고요수목원",
+   "address": "경기도 가평군 상면 수목원로 435",
+   "region": "가평군",
+   "lat": 37.744026,
+   "lng": 127.35286,
+   "oneLiner": "겨울밤 정원 전체에 조명을 켜는 가평 수목원",
+   "tags": {
+    "date": 2,
+    "kids": 2
    },
    "recentCount": 2,
    "lastMentioned": "2026-12"
@@ -1785,6 +1815,20 @@
    "lastMentioned": "2026-12"
   },
   {
+   "id": "9509bb7c31ee",
+   "name": "국립과천과학관",
+   "address": "경기도 과천시 상하벌로 110",
+   "region": "과천시",
+   "lat": 37.43964,
+   "lng": 127.002294,
+   "oneLiner": "공룡·우주·천문을 체험하는 과학관",
+   "tags": {
+    "kids": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
    "id": "bdc4d6d532fe",
    "name": "국립김해박물관 어린이박물관",
    "address": "경남 김해시 구산동 232",
@@ -1822,6 +1866,34 @@
    "oneLiner": "벽돌 쌓기와 미니 굴삭기 조종 체험이 열리는 과학관",
    "tags": {
     "kids": 3
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
+   "id": "81c26b60f305",
+   "name": "국립어린이과학관",
+   "address": "서울특별시 종로구 창경궁로 215",
+   "region": "종로구",
+   "lat": 37.582035,
+   "lng": 126.997011,
+   "oneLiner": "무료 로봇쇼가 있는 종로 어린이 과학관",
+   "tags": {
+    "kids": 3
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
+   "id": "ca0fd54310ba",
+   "name": "국립전북기상과학관",
+   "address": "전북특별자치도 정읍시 서부산업도로 168-43",
+   "region": "정읍시",
+   "lat": 35.56406,
+   "lng": 126.838117,
+   "oneLiner": "정읍 딸기 농장에서 차로 3분 거리의 기상 과학관",
+   "tags": {
+    "kids": 1
    },
    "recentCount": 1,
    "lastMentioned": "2026-12"
@@ -2596,6 +2668,20 @@
    },
    "recentCount": 1,
    "lastMentioned": "2026-10"
+  },
+  {
+   "id": "d9d0601a4933",
+   "name": "대한민국역사박물관",
+   "address": "서울특별시 종로구 세종대로 198",
+   "region": "종로구",
+   "lat": 37.57408,
+   "lng": 126.97756,
+   "oneLiner": "전시를 보고 옥상정원에서 광화문 야경을 보는 박물관",
+   "tags": {
+    "kids": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
   },
   {
    "id": "b5de89f1c39e",
@@ -5180,20 +5266,6 @@
    "lastMentioned": "2026-12"
   },
   {
-   "id": "ed3894bcb455",
-   "name": "빌라.1990",
-   "address": "서울 성동구 둘레9길 17 2층",
-   "region": "성동구",
-   "lat": 37.537758,
-   "lng": 127.051006,
-   "oneLiner": "빈티지 유럽풍 공간에 클래식 트리를 둔 성수 카페",
-   "tags": {
-    "dog": 3
-   },
-   "recentCount": 1,
-   "lastMentioned": "2026-12"
-  },
-  {
    "id": "b9e62c201aa0",
    "name": "쁘리모",
    "address": "대전 유성구 온천북로 7",
@@ -5447,6 +5519,20 @@
    },
    "recentCount": 1,
    "lastMentioned": "2026-10"
+  },
+  {
+   "id": "55cf8805a24e",
+   "name": "서대문자연사박물관",
+   "address": "서울특별시 서대문구 연희로32길 51",
+   "region": "서대문구",
+   "lat": 37.576748,
+   "lng": 126.937861,
+   "oneLiner": "공룡 골격과 자연사를 보는 박물관",
+   "tags": {
+    "kids": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
   },
   {
    "id": "b298a1d0d83b",
@@ -6152,6 +6238,25 @@
    },
    "recentCount": 1,
    "lastMentioned": "2026-04"
+  },
+  {
+   "id": "6648bcf61156",
+   "name": "수상한 도시의 이웃들",
+   "address": "경기도 동두천시 평화로2910번길 46",
+   "region": "동두천시",
+   "lat": 37.944845,
+   "lng": 127.064419,
+   "oneLiner": "동두천 어린이박물관 2층에 새로 연 전시",
+   "tags": {
+    "kids": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12",
+   "event": {
+    "kind": "exhibition",
+    "start": "2026-12-16",
+    "end": "2027-01-13"
+   }
   },
   {
    "id": "e8824b150b92",
@@ -7796,6 +7901,20 @@
    "lastMentioned": "2026-12"
   },
   {
+   "id": "0040c964764e",
+   "name": "우리꽃식물원",
+   "address": "경기도 화성시 만세구 팔탄면 3.1만세로 777-17",
+   "region": "화성시 만세구",
+   "lat": 37.114819,
+   "lng": 126.882863,
+   "oneLiner": "한옥 모양 유리 온실에서 우리 꽃을 보는 식물원",
+   "tags": {
+    "kids": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
    "id": "6185ddb96da1",
    "name": "우마텐 텐동",
    "address": "서울특별시 성동구 동일로 143",
@@ -8317,6 +8436,20 @@
    "lastMentioned": "2026-12"
   },
   {
+   "id": "f285aab20872",
+   "name": "인천어린이과학관",
+   "address": "인천광역시 계양구 방축로 21",
+   "region": "계양구",
+   "lat": 37.551565,
+   "lng": 126.739953,
+   "oneLiner": "인체·자연·도시를 체험으로 배우는 어린이 과학관",
+   "tags": {
+    "kids": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
    "id": "91246f8e3f2b",
    "name": "일글책",
    "address": "대구 중구 대봉동 741-10",
@@ -8550,6 +8683,20 @@
    "lat": 35.563286,
    "lng": 127.147113,
    "oneLiner": "임실에서 겨울에 묵는 글램핑장",
+   "tags": {
+    "kids": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
+   "id": "d6ec3a97d682",
+   "name": "전곡선사박물관",
+   "address": "경기도 연천군 전곡읍 평화로443번길 2",
+   "region": "연천군",
+   "lat": 38.011217,
+   "lng": 127.066427,
+   "oneLiner": "구석기 시대와 인류의 역사를 보는 박물관",
    "tags": {
     "kids": 2
    },
@@ -8862,6 +9009,20 @@
    "tags": {
     "date": 1,
     "dog": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
+   "id": "5c7eaebcf2bf",
+   "name": "철도박물관",
+   "address": "경기도 의왕시 철도박물관로 142",
+   "region": "의왕시",
+   "lat": 37.314045,
+   "lng": 126.9513,
+   "oneLiner": "모형 기차와 실제 기관차를 보는 박물관",
+   "tags": {
+    "kids": 2
    },
    "recentCount": 1,
    "lastMentioned": "2026-12"
