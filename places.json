@@ -34,6 +34,48 @@
    "lastMentioned": "2026-12"
   },
   {
+   "id": "ec18a4299565",
+   "name": "국립민속박물관",
+   "address": "서울 종로구 삼청로 37",
+   "region": "종로구",
+   "lat": 37.579483,
+   "lng": 126.978762,
+   "oneLiner": "이야기가 있는 전시로 전통 문화를 체험하는 어린이 박물관",
+   "tags": {
+    "kids": 3
+   },
+   "recentCount": 6,
+   "lastMentioned": "2026-12"
+  },
+  {
+   "id": "02d4c2e94807",
+   "name": "서울공예박물관",
+   "address": "서울 종로구 율곡로3길 4",
+   "region": "종로구",
+   "lat": 37.576646,
+   "lng": 126.983529,
+   "oneLiner": "5~9세에 맞춘 어린이박물관에서 공예를 체험하는 곳",
+   "tags": {
+    "kids": 3
+   },
+   "recentCount": 6,
+   "lastMentioned": "2026-12"
+  },
+  {
+   "id": "d9d0601a4933",
+   "name": "대한민국역사박물관",
+   "address": "서울특별시 종로구 세종대로 198",
+   "region": "종로구",
+   "lat": 37.57408,
+   "lng": 126.97756,
+   "oneLiner": "전시를 보고 옥상정원에서 광화문 야경을 보는 박물관",
+   "tags": {
+    "kids": 2
+   },
+   "recentCount": 5,
+   "lastMentioned": "2026-12"
+  },
+  {
    "id": "d4eab534b973",
    "name": "서생이화",
    "address": "울산 울주군 서생면 용연길 160",
@@ -80,6 +122,20 @@
    "lastMentioned": "2026-12"
   },
   {
+   "id": "cf3d1c0ad439",
+   "name": "하이커그라운드",
+   "address": "서울 중구 청계천로 40",
+   "region": "중구",
+   "lat": 37.568528,
+   "lng": 126.981629,
+   "oneLiner": "뮤직비디오 촬영 같은 미디어 체험을 무료로 하는 곳",
+   "tags": {
+    "kids": 3
+   },
+   "recentCount": 5,
+   "lastMentioned": "2026-12"
+  },
+  {
    "id": "eb9d1a7845b7",
    "name": "villa.1990",
    "address": "서울 성동구 둘레9길 17 2층",
@@ -90,6 +146,20 @@
    "tags": {
     "date": 1,
     "dog": 3
+   },
+   "recentCount": 4,
+   "lastMentioned": "2026-12"
+  },
+  {
+   "id": "e41639b494b8",
+   "name": "국립경찰박물관",
+   "address": "서울 종로구 송월길 162",
+   "region": "종로구",
+   "lat": 37.572079,
+   "lng": 126.961984,
+   "oneLiner": "경찰 오토바이를 타 보고 제복을 입어 보는 박물관",
+   "tags": {
+    "kids": 2
    },
    "recentCount": 4,
    "lastMentioned": "2026-12"
@@ -124,6 +194,35 @@
    "lastMentioned": "2026-12"
   },
   {
+   "id": "e4d0d84557a6",
+   "name": "서울역사박물관",
+   "address": "서울 종로구 새문안로 55",
+   "region": "종로구",
+   "lat": 37.570499,
+   "lng": 126.971067,
+   "oneLiner": "6~13세 어린이와 가족이 예약하고 가는 무료 체험 공간",
+   "tags": {
+    "kids": 3
+   },
+   "recentCount": 4,
+   "lastMentioned": "2026-12"
+  },
+  {
+   "id": "e153fabc6a00",
+   "name": "청운문학도서관",
+   "address": "서울 종로구 자하문로36길 40",
+   "region": "종로구",
+   "lat": 37.590319,
+   "lng": 126.96591,
+   "oneLiner": "창밖 폭포를 보며 책을 읽는 한옥 도서관",
+   "tags": {
+    "date": 2,
+    "kids": 2
+   },
+   "recentCount": 4,
+   "lastMentioned": "2026-12"
+  },
+  {
    "id": "1926644b5ade",
    "name": "클래식 해례커피 성수본점",
    "address": "서울 성동구 연무장길 28-20 1층",
@@ -136,6 +235,20 @@
     "dog": 2
    },
    "recentCount": 4,
+   "lastMentioned": "2026-12"
+  },
+  {
+   "id": "9537925ab149",
+   "name": "가무",
+   "address": "서울 중구 명동4길 16",
+   "region": "중구",
+   "lat": 37.562996,
+   "lng": 126.983611,
+   "oneLiner": "혼카페 목록에 오른 중구 카페",
+   "tags": {
+    "alone": 2
+   },
+   "recentCount": 3,
    "lastMentioned": "2026-12"
   },
   {
@@ -167,6 +280,20 @@
    "lastMentioned": "2026-12"
   },
   {
+   "id": "dfbba15ecafc",
+   "name": "국립고궁박물관",
+   "address": "서울 종로구 효자로 12",
+   "region": "종로구",
+   "lat": 37.57659,
+   "lng": 126.97497,
+   "oneLiner": "왕실의 방과 보물을 무료로 보는 박물관",
+   "tags": {
+    "kids": 2
+   },
+   "recentCount": 3,
+   "lastMentioned": "2026-12"
+  },
+  {
    "id": "9509bb7c31ee",
    "name": "국립과천과학관",
    "address": "경기도 과천시 상하벌로 110",
@@ -174,6 +301,20 @@
    "lat": 37.43964,
    "lng": 127.002294,
    "oneLiner": "공룡·우주·천문을 체험하는 과학관",
+   "tags": {
+    "kids": 2
+   },
+   "recentCount": 3,
+   "lastMentioned": "2026-12"
+  },
+  {
+   "id": "4a8afdb4cf83",
+   "name": "국립현대미술관 서울",
+   "address": "서울 종로구 삼청로 30",
+   "region": "종로구",
+   "lat": 37.578627,
+   "lng": 126.980087,
+   "oneLiner": "경복궁 옆 마당 넓은 현대 미술관",
    "tags": {
     "kids": 2
    },
@@ -194,6 +335,34 @@
    },
    "recentCount": 3,
    "lastMentioned": "2026-09"
+  },
+  {
+   "id": "ebe1297a23c4",
+   "name": "딜쿠샤",
+   "address": "서울 종로구 사직로2길 17",
+   "region": "종로구",
+   "lat": 37.573019,
+   "lng": 126.963509,
+   "oneLiner": "일제 강점기 외국인 기자가 살던 붉은 벽돌 집",
+   "tags": {
+    "kids": 2
+   },
+   "recentCount": 3,
+   "lastMentioned": "2026-12"
+  },
+  {
+   "id": "209c6c799f0e",
+   "name": "뮤지엄김치간",
+   "address": "서울 종로구 인사동길 35-4",
+   "region": "종로구",
+   "lat": 37.573556,
+   "lng": 126.984865,
+   "oneLiner": "김치의 역사를 보고 김치 만들기를 체험하는 박물관",
+   "tags": {
+    "kids": 3
+   },
+   "recentCount": 3,
+   "lastMentioned": "2026-12"
   },
   {
    "id": "743834de5fbd",
@@ -264,6 +433,20 @@
    "oneLiner": "종로5가역 근처, 혼자 조용히 머물며 생각하기 좋은 카페",
    "tags": {
     "alone": 2
+   },
+   "recentCount": 3,
+   "lastMentioned": "2026-12"
+  },
+  {
+   "id": "a9f4bd940221",
+   "name": "윤동주문학관",
+   "address": "서울 종로구 창의문로 119",
+   "region": "종로구",
+   "lat": 37.592117,
+   "lng": 126.967121,
+   "oneLiner": "옛 가압장을 고쳐 시인을 기리는 문학관",
+   "tags": {
+    "kids": 2
    },
    "recentCount": 3,
    "lastMentioned": "2026-12"
@@ -341,6 +524,20 @@
    "lastMentioned": "2026-12"
   },
   {
+   "id": "56eb4214ae86",
+   "name": "한국은행 화폐박물관",
+   "address": "서울 중구 남대문로 39",
+   "region": "중구",
+   "lat": 37.562509,
+   "lng": 126.979729,
+   "oneLiner": "경제 개념을 배우는 체험이 많은 무료 박물관",
+   "tags": {
+    "kids": 2
+   },
+   "recentCount": 3,
+   "lastMentioned": "2026-12"
+  },
+  {
    "id": "fb993c63de1b",
    "name": "헐스",
    "address": "부산광역시 강서구 식만로 94",
@@ -357,6 +554,20 @@
    "lastMentioned": "2026-12"
   },
   {
+   "id": "330a4c581c65",
+   "name": "KT 온마루",
+   "address": "서울 종로구 세종대로 178",
+   "region": "종로구",
+   "lat": 37.572158,
+   "lng": 126.977802,
+   "oneLiner": "통신의 역사와 기술을 체험하는 광화문의 전시관",
+   "tags": {
+    "kids": 2
+   },
+   "recentCount": 2,
+   "lastMentioned": "2026-04"
+  },
+  {
    "id": "21f284018ded",
    "name": "umoae",
    "address": "서울 용산구 한강대로84길 21-17",
@@ -369,20 +580,6 @@
    },
    "recentCount": 2,
    "lastMentioned": "2026-03"
-  },
-  {
-   "id": "9537925ab149",
-   "name": "가무",
-   "address": "서울 중구 명동4길 16",
-   "region": "중구",
-   "lat": 37.562996,
-   "lng": 126.983611,
-   "oneLiner": "혼카페 목록에 오른 중구 카페",
-   "tags": {
-    "alone": 2
-   },
-   "recentCount": 2,
-   "lastMentioned": "2026-12"
   },
   {
    "id": "93f43783829f",
@@ -473,18 +670,18 @@
    "lastMentioned": "2026-12"
   },
   {
-   "id": "ec18a4299565",
-   "name": "국립민속박물관 어린이박물관",
-   "address": "서울 종로구 삼청로 37",
+   "id": "b41186f00fa1",
+   "name": "국립기상박물관",
+   "address": "서울 종로구 송월길 52",
    "region": "종로구",
-   "lat": 37.579483,
-   "lng": 126.978762,
-   "oneLiner": "이야기가 있는 전시로 전통 문화를 체험하는 어린이 박물관",
+   "lat": 37.570227,
+   "lng": 126.966211,
+   "oneLiner": "날씨 관측의 역사를 보는 옛 기상 관측소 박물관",
    "tags": {
-    "kids": 3
+    "kids": 2
    },
    "recentCount": 2,
-   "lastMentioned": "2026-12"
+   "lastMentioned": "2026-04"
   },
   {
    "id": "a98ba0358b65",
@@ -497,6 +694,20 @@
    "tags": {
     "date": 1,
     "kids": 2
+   },
+   "recentCount": 2,
+   "lastMentioned": "2026-12"
+  },
+  {
+   "id": "81c26b60f305",
+   "name": "국립어린이과학관",
+   "address": "서울특별시 종로구 창경궁로 215",
+   "region": "종로구",
+   "lat": 37.582035,
+   "lng": 126.997011,
+   "oneLiner": "무료 로봇쇼가 있는 종로 어린이 과학관",
+   "tags": {
+    "kids": 3
    },
    "recentCount": 2,
    "lastMentioned": "2026-12"
@@ -603,20 +814,6 @@
    "lastMentioned": "2026-12"
   },
   {
-   "id": "d9d0601a4933",
-   "name": "대한민국역사박물관",
-   "address": "서울특별시 종로구 세종대로 198",
-   "region": "종로구",
-   "lat": 37.57408,
-   "lng": 126.97756,
-   "oneLiner": "전시를 보고 옥상정원에서 광화문 야경을 보는 박물관",
-   "tags": {
-    "kids": 2
-   },
-   "recentCount": 2,
-   "lastMentioned": "2026-12"
-  },
-  {
    "id": "49c30ef040cd",
    "name": "더소가카페 서촌점",
    "address": "서울 종로구 필운대로 44 1층, 2층",
@@ -698,6 +895,20 @@
    "oneLiner": "혼카페 목록에 오른 용산구 카페",
    "tags": {
     "alone": 2
+   },
+   "recentCount": 2,
+   "lastMentioned": "2026-12"
+  },
+  {
+   "id": "3d5fb21ded31",
+   "name": "명동성당",
+   "address": "서울 중구 명동길 74",
+   "region": "중구",
+   "lat": 37.563672,
+   "lng": 126.98678,
+   "oneLiner": "명동 한가운데의 오래된 벽돌 성당. 겨울에는 정원에 장미 조명을 밝힌다",
+   "tags": {
+    "kids": 2
    },
    "recentCount": 2,
    "lastMentioned": "2026-12"
@@ -875,6 +1086,49 @@
    "lastMentioned": "2026-12"
   },
   {
+   "id": "391d7a0a0e48",
+   "name": "서울교육박물관",
+   "address": "서울 종로구 북촌로5길 48",
+   "region": "종로구",
+   "lat": 37.581259,
+   "lng": 126.983867,
+   "oneLiner": "옛 교실과 교과서를 보는 정독도서관 안의 박물관",
+   "tags": {
+    "kids": 2
+   },
+   "recentCount": 2,
+   "lastMentioned": "2026-04"
+  },
+  {
+   "id": "61d8e13d7df5",
+   "name": "서울시립 미술아카이브",
+   "address": "서울 종로구 평창문화로 101",
+   "region": "종로구",
+   "lat": 37.6078,
+   "lng": 126.971902,
+   "oneLiner": "미술 자료를 보고 쉬는 평창동의 미술관",
+   "tags": {
+    "kids": 2
+   },
+   "recentCount": 2,
+   "lastMentioned": "2026-04"
+  },
+  {
+   "id": "2730b87a49ae",
+   "name": "석파정 서울미술관",
+   "address": "서울 종로구 창의문로11길 4-1",
+   "region": "종로구",
+   "lat": 37.594967,
+   "lng": 126.962429,
+   "oneLiner": "전시를 본 뒤 숲속 산책길을 걷는 부암동 미술관",
+   "tags": {
+    "date": 2,
+    "kids": 2
+   },
+   "recentCount": 2,
+   "lastMentioned": "2026-12"
+  },
+  {
    "id": "9ceb41680cf8",
    "name": "선수촌가든 올림픽공원점",
    "address": "서울 송파구 양재대로72길 5",
@@ -902,6 +1156,20 @@
    },
    "recentCount": 2,
    "lastMentioned": "2026-12"
+  },
+  {
+   "id": "822c35df5c10",
+   "name": "세종이야기 충무공이야기",
+   "address": "서울 종로구 세종대로 175",
+   "region": "종로구",
+   "lat": 37.571851,
+   "lng": 126.976172,
+   "oneLiner": "광화문광장 지하에서 세종대왕과 이순신 전시를 보는 곳",
+   "tags": {
+    "kids": 2
+   },
+   "recentCount": 2,
+   "lastMentioned": "2026-04"
   },
   {
    "id": "0b5b3a26a389",
@@ -1655,20 +1923,6 @@
    "lastMentioned": "2026-12"
   },
   {
-   "id": "cf3d1c0ad439",
-   "name": "하이커그라운드",
-   "address": "서울 중구 청계천로 40",
-   "region": "중구",
-   "lat": 37.568528,
-   "lng": 126.981629,
-   "oneLiner": "뮤직비디오 촬영 같은 미디어 체험을 무료로 하는 곳",
-   "tags": {
-    "kids": 3
-   },
-   "recentCount": 2,
-   "lastMentioned": "2026-12"
-  },
-  {
    "id": "8de15a87f00b",
    "name": "하티하티하우스",
    "address": "서울 종로구 율곡로5길 24 1층",
@@ -1726,6 +1980,21 @@
    "lastMentioned": "2026-05"
   },
   {
+   "id": "2c195552d0f1",
+   "name": "한주 다이어리",
+   "address": "서울 중구 충무로4길 2",
+   "region": "중구",
+   "lat": 37.564943,
+   "lng": 126.992994,
+   "oneLiner": "만 원이 안 되는 다이어리와 수첩 키링이 가득한 문구 가게",
+   "tags": {
+    "alone": 2,
+    "date": 2
+   },
+   "recentCount": 2,
+   "lastMentioned": "2026-08"
+  },
+  {
    "id": "34112d5a7a87",
    "name": "해남천일관",
    "address": "서울 서초구 반포대로39길 36-1",
@@ -1772,6 +2041,20 @@
    },
    "recentCount": 2,
    "lastMentioned": "2026-12"
+  },
+  {
+   "id": "5cd61ad456ff",
+   "name": "헬로키티 애플카페",
+   "address": "서울 중구 명동6길 15",
+   "region": "중구",
+   "lat": 37.562617,
+   "lng": 126.984471,
+   "oneLiner": "헬로키티로 꾸민 명동의 캐릭터 카페",
+   "tags": {
+    "kids": 2
+   },
+   "recentCount": 2,
+   "lastMentioned": "2026-06"
   },
   {
    "id": "39bd387aca0b",
@@ -1938,6 +2221,24 @@
    "event": {
     "kind": "exhibition",
     "end": "2027-01-23"
+   }
+  },
+  {
+   "id": "52577bebf707",
+   "name": "SLP 어린이회관 눈썰매장",
+   "address": "서울 광진구 광나루로 441",
+   "region": "광진구",
+   "lat": 37.547249,
+   "lng": 127.078296,
+   "oneLiner": "어린이회관에 여는 겨울 눈썰매장",
+   "tags": {
+    "kids": 3
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12",
+   "event": {
+    "kind": "festival",
+    "end": "2027-03-01"
    }
   },
   {
@@ -2484,6 +2785,20 @@
    "lastMentioned": "2026-12"
   },
   {
+   "id": "8a92478c00bd",
+   "name": "공평도시유적전시관",
+   "address": "서울 종로구 우정국로 26",
+   "region": "종로구",
+   "lat": 37.571492,
+   "lng": 126.983654,
+   "oneLiner": "빌딩 지하 유리 바닥 아래로 조선 시대 골목 유적을 보는 전시관",
+   "tags": {
+    "kids": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-01"
+  },
+  {
    "id": "19821a0c212a",
    "name": "곷",
    "address": "서울 광진구 광장로5길 6 1층",
@@ -2622,34 +2937,6 @@
    "lastMentioned": "2026-12"
   },
   {
-   "id": "e41639b494b8",
-   "name": "국립경찰박물관",
-   "address": "서울 종로구 송월길 162",
-   "region": "종로구",
-   "lat": 37.572079,
-   "lng": 126.961984,
-   "oneLiner": "경찰 오토바이를 타 보고 제복을 입어 보는 박물관",
-   "tags": {
-    "kids": 2
-   },
-   "recentCount": 1,
-   "lastMentioned": "2026-12"
-  },
-  {
-   "id": "dfbba15ecafc",
-   "name": "국립고궁박물관",
-   "address": "서울 종로구 효자로 12",
-   "region": "종로구",
-   "lat": 37.57659,
-   "lng": 126.97497,
-   "oneLiner": "왕실의 방과 보물을 무료로 보는 박물관",
-   "tags": {
-    "kids": 2
-   },
-   "recentCount": 1,
-   "lastMentioned": "2026-12"
-  },
-  {
    "id": "bdc4d6d532fe",
    "name": "국립김해박물관 어린이박물관",
    "address": "경남 김해시 구산동 232",
@@ -2705,20 +2992,6 @@
    },
    "recentCount": 1,
    "lastMentioned": "2026-01"
-  },
-  {
-   "id": "81c26b60f305",
-   "name": "국립어린이과학관",
-   "address": "서울특별시 종로구 창경궁로 215",
-   "region": "종로구",
-   "lat": 37.582035,
-   "lng": 126.997011,
-   "oneLiner": "무료 로봇쇼가 있는 종로 어린이 과학관",
-   "tags": {
-    "kids": 3
-   },
-   "recentCount": 1,
-   "lastMentioned": "2026-12"
   },
   {
    "id": "ca0fd54310ba",
@@ -3331,6 +3604,38 @@
    "lastMentioned": "2026-12"
   },
   {
+   "id": "77af7af2590e",
+   "name": "남양주 어린이비전센터 사계절썰매장",
+   "address": "경기 남양주시 진접읍 해밀예당1로 96",
+   "region": "남양주시",
+   "lat": 37.717042,
+   "lng": 127.191121,
+   "oneLiner": "어린이비전센터의 사계절 썰매장",
+   "tags": {
+    "kids": 3
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12",
+   "event": {
+    "kind": "festival",
+    "end": "2027-02-28"
+   }
+  },
+  {
+   "id": "f9ffc8c8149a",
+   "name": "낭만포차",
+   "address": "서울 종로구 돈화문로11길 23",
+   "region": "종로구",
+   "lat": 37.572322,
+   "lng": 126.990095,
+   "oneLiner": "해 질 무렵 길에 자리를 펴는 종로3가 포차 거리의 탕수육·산낙지집",
+   "tags": {
+    "kids": 1
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-06"
+  },
+  {
    "id": "361c004f81b3",
    "name": "네모집 청담점",
    "address": "서울 강남구 선릉로148길 38",
@@ -3357,6 +3662,18 @@
    },
    "recentCount": 1,
    "lastMentioned": "2026-03"
+  },
+  {
+   "id": "cf557229744b",
+   "name": "노말에이",
+   "address": "서울 중구 마른내로 12",
+   "region": "중구",
+   "lat": 37.564609,
+   "lng": 126.989123,
+   "oneLiner": "책과 인쇄물을 파는 4층의 작은 서점",
+   "tags": {},
+   "recentCount": 1,
+   "lastMentioned": "2026-06"
   },
   {
    "id": "6cd704749ff1",
@@ -3485,6 +3802,18 @@
    },
    "recentCount": 1,
    "lastMentioned": "2026-01"
+  },
+  {
+   "id": "7dfa4fb8a203",
+   "name": "뉴뉴 기프트샵",
+   "address": "서울 중구 명동4길 22",
+   "region": "중구",
+   "lat": 37.562671,
+   "lng": 126.98369,
+   "oneLiner": "4층까지 소품과 선물이 가득한 명동의 가게",
+   "tags": {},
+   "recentCount": 1,
+   "lastMentioned": "2026-06"
   },
   {
    "id": "51383d1c66ec",
@@ -4187,6 +4516,21 @@
    },
    "recentCount": 1,
    "lastMentioned": "2026-11"
+  },
+  {
+   "id": "415548728882",
+   "name": "도탑다",
+   "address": "서울 중구 충무로 52-2",
+   "region": "중구",
+   "lat": 37.565853,
+   "lng": 126.99288,
+   "oneLiner": "잡지와 커피를 파는 90년대 일본풍 빈티지 카페",
+   "tags": {
+    "alone": 2,
+    "date": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-08"
   },
   {
    "id": "94ffed7e4cda",
@@ -4939,6 +5283,24 @@
    "lastMentioned": "2026-11"
   },
   {
+   "id": "7b51750d6fa0",
+   "name": "롯데백화점 본점 크리스마스 트리",
+   "address": "서울 중구 남대문로 81",
+   "region": "중구",
+   "lat": 37.564725,
+   "lng": 126.981732,
+   "oneLiner": "저녁마다 불을 밝히는 백화점 앞 크리스마스 트리와 조명 거리",
+   "tags": {
+    "kids": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12",
+   "event": {
+    "kind": "festival",
+    "end": "2026-12-31"
+   }
+  },
+  {
    "id": "25bde14ba8b9",
    "name": "롱앤쇼트",
    "address": "서울 서대문구 홍제내2나길 46",
@@ -5093,6 +5455,20 @@
    },
    "recentCount": 1,
    "lastMentioned": "2026-12"
+  },
+  {
+   "id": "987a777b131a",
+   "name": "리오네커피",
+   "address": "서울 중구 을지로 157",
+   "region": "중구",
+   "lat": 37.56752,
+   "lng": 126.995427,
+   "oneLiner": "대림상가 3층 거리의 카페",
+   "tags": {
+    "date": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-05"
   },
   {
    "id": "85578c9ac9c4",
@@ -5650,6 +6026,20 @@
    },
    "recentCount": 1,
    "lastMentioned": "2026-09"
+  },
+  {
+   "id": "da94c0fba02c",
+   "name": "명동교자",
+   "address": "서울특별시 중구 명동10길 29",
+   "region": "중구",
+   "lat": 37.562573,
+   "lng": 126.985761,
+   "oneLiner": "마늘 김치와 칼국수·만두로 알려진 명동의 식당",
+   "tags": {
+    "kids": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
   },
   {
    "id": "7962302f6de0",
@@ -6234,20 +6624,6 @@
    "lastMentioned": "2026-11"
   },
   {
-   "id": "209c6c799f0e",
-   "name": "뮤지엄김치간",
-   "address": "서울 종로구 인사동길 35-4",
-   "region": "종로구",
-   "lat": 37.573556,
-   "lng": 126.984865,
-   "oneLiner": "김치의 역사를 보고 김치 만들기를 체험하는 박물관",
-   "tags": {
-    "kids": 3
-   },
-   "recentCount": 1,
-   "lastMentioned": "2026-01"
-  },
-  {
    "id": "2ccbdbc5e2f3",
    "name": "뮤직컴플렉스서울",
    "address": "서울 종로구 인사동길 49",
@@ -6554,6 +6930,21 @@
    },
    "recentCount": 1,
    "lastMentioned": "2026-03"
+  },
+  {
+   "id": "d888d8612b17",
+   "name": "반달의 집",
+   "address": "서울 중구 충무로 46",
+   "region": "중구",
+   "lat": 37.565123,
+   "lng": 126.992982,
+   "oneLiner": "아지트 같은 한 뼘 크기 책방",
+   "tags": {
+    "alone": 2,
+    "date": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-08"
   },
   {
    "id": "5fce8ee33486",
@@ -7265,6 +7656,20 @@
    "lastMentioned": "2026-06"
   },
   {
+   "id": "c81369b5a4a3",
+   "name": "빠우",
+   "address": "서울 중구 을지로 157",
+   "region": "중구",
+   "lat": 37.56752,
+   "lng": 126.995427,
+   "oneLiner": "대림상가 3층 거리의 가게",
+   "tags": {
+    "date": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-05"
+  },
+  {
    "id": "b9e62c201aa0",
    "name": "쁘리모",
    "address": "대전 유성구 온천북로 7",
@@ -7399,6 +7804,21 @@
    "lastMentioned": "2026-12"
   },
   {
+   "id": "43f9e9108753",
+   "name": "산 을지로점",
+   "address": "서울 중구 충무로4길 3",
+   "region": "중구",
+   "lat": 37.565078,
+   "lng": 126.992982,
+   "oneLiner": "서서 마시는 드립 커피집",
+   "tags": {
+    "alone": 2,
+    "date": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-08"
+  },
+  {
    "id": "01c37327a523",
    "name": "산가원 글램핑",
    "address": "경남 산청군 금서면 쌍재로 117",
@@ -7516,6 +7936,20 @@
    "lastMentioned": "2026-12"
   },
   {
+   "id": "38a0289ded78",
+   "name": "삼미정",
+   "address": "서울 중구 을지로 157",
+   "region": "중구",
+   "lat": 37.56752,
+   "lng": 126.995427,
+   "oneLiner": "대림상가 3층 거리의 식당",
+   "tags": {
+    "date": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-05"
+  },
+  {
    "id": "7259b1bc1836",
    "name": "삼백집",
    "address": "전북 전주시 완산구 고사동 454-1",
@@ -7588,6 +8022,20 @@
    "lastMentioned": "2026-12"
   },
   {
+   "id": "ac764301064b",
+   "name": "상상을담다",
+   "address": "서울 종로구 인사동길 44",
+   "region": "종로구",
+   "lat": 37.574258,
+   "lng": 126.984876,
+   "oneLiner": "쌈지길 3층에서 미니어처를 만들어 보는 체험 공방",
+   "tags": {
+    "kids": 3
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-06"
+  },
+  {
    "id": "a7e02a4658bc",
    "name": "상식당",
    "address": "울산 남구 달동 1262-5",
@@ -7597,6 +8045,20 @@
    "oneLiner": "숙성 고기와 솥밥을 내는 달동의 식당",
    "tags": {
     "friends": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
+   "id": "56af90622e8d",
+   "name": "상촌재",
+   "address": "서울 종로구 자하문로17길 12-11",
+   "region": "종로구",
+   "lat": 37.581874,
+   "lng": 126.96974,
+   "oneLiner": "서촌에 되살린 전통 한옥 문화 공간",
+   "tags": {
+    "kids": 2
    },
    "recentCount": 1,
    "lastMentioned": "2026-12"
@@ -7707,18 +8169,18 @@
    "lastMentioned": "2026-11"
   },
   {
-   "id": "02d4c2e94807",
-   "name": "서울공예박물관",
-   "address": "서울 종로구 율곡로3길 4",
+   "id": "0876474d5450",
+   "name": "서울대학교 의학박물관",
+   "address": "서울 종로구 대학로 101",
    "region": "종로구",
-   "lat": 37.576646,
-   "lng": 126.983529,
-   "oneLiner": "5~9세에 맞춘 어린이박물관에서 공예를 체험하는 곳",
+   "lat": 37.580458,
+   "lng": 126.997204,
+   "oneLiner": "옛 대한의원 건물에서 의학의 역사를 보는 박물관",
    "tags": {
-    "kids": 3
+    "kids": 2
    },
    "recentCount": 1,
-   "lastMentioned": "2026-12"
+   "lastMentioned": "2026-04"
   },
   {
    "id": "53642dbad8a6",
@@ -7805,6 +8267,20 @@
    "lastMentioned": "2026-12"
   },
   {
+   "id": "fea8de91d78a",
+   "name": "서울우리소리박물관",
+   "address": "서울 종로구 율곡로 96",
+   "region": "종로구",
+   "lat": 37.577228,
+   "lng": 126.989595,
+   "oneLiner": "민요를 듣고 체험하는 창덕궁 앞 한옥 박물관",
+   "tags": {
+    "kids": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-01"
+  },
+  {
    "id": "5586acd411d7",
    "name": "서울우유 양주공장",
    "address": "경기 양주시 은현면 예원대학로 62",
@@ -7878,20 +8354,6 @@
    },
    "recentCount": 1,
    "lastMentioned": "2026-12"
-  },
-  {
-   "id": "2730b87a49ae",
-   "name": "석파정 서울미술관",
-   "address": "서울 종로구 창의문로11길 4-1",
-   "region": "종로구",
-   "lat": 37.594967,
-   "lng": 126.962429,
-   "oneLiner": "전시를 본 뒤 숲속 산책길을 걷는 부암동 미술관",
-   "tags": {
-    "date": 2
-   },
-   "recentCount": 1,
-   "lastMentioned": "2026-11"
   },
   {
    "id": "287b09a3df1f",
@@ -8082,6 +8544,18 @@
    },
    "recentCount": 1,
    "lastMentioned": "2026-11"
+  },
+  {
+   "id": "ab0d06d5d6b6",
+   "name": "세운나 다방",
+   "address": "서울 중구 을지로 157",
+   "region": "중구",
+   "lat": 37.56752,
+   "lng": 126.995427,
+   "oneLiner": "대림상가 4층의 작은 다방",
+   "tags": {},
+   "recentCount": 1,
+   "lastMentioned": "2026-06"
   },
   {
    "id": "597dec7f80bb",
@@ -8326,6 +8800,18 @@
    },
    "recentCount": 1,
    "lastMentioned": "2026-12"
+  },
+  {
+   "id": "ef224adbdbdb",
+   "name": "소요서가",
+   "address": "서울 중구 청계천로 160",
+   "region": "중구",
+   "lat": 37.568051,
+   "lng": 126.995359,
+   "oneLiner": "청계상가 3층의 철학 서점",
+   "tags": {},
+   "recentCount": 1,
+   "lastMentioned": "2026-06"
   },
   {
    "id": "af098de0b569",
@@ -9368,6 +9854,20 @@
    "lastMentioned": "2026-10"
   },
   {
+   "id": "96a4bc1bb08a",
+   "name": "아르코미술관",
+   "address": "서울 종로구 동숭길 3",
+   "region": "종로구",
+   "lat": 37.5797,
+   "lng": 127.002505,
+   "oneLiner": "마로니에공원의 붉은 벽돌 미술관",
+   "tags": {
+    "kids": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-01"
+  },
+  {
    "id": "b5e9472e2ec7",
    "name": "아리수나라",
    "address": "서울 광진구 능동로 216",
@@ -9438,6 +9938,18 @@
    "lastMentioned": "2026-11"
   },
   {
+   "id": "f2d8151f0ad3",
+   "name": "아소토 베이커리",
+   "address": "서울 중구 수표로10길 19",
+   "region": "중구",
+   "lat": 37.563744,
+   "lng": 126.991432,
+   "oneLiner": "아침부터 여는 을지로의 빵집",
+   "tags": {},
+   "recentCount": 1,
+   "lastMentioned": "2026-06"
+  },
+  {
    "id": "12c5db192fd1",
    "name": "아우로라",
    "address": "경상북도 포항시 북구 송라면 동해대로3218번길 58",
@@ -9450,6 +9962,20 @@
    },
    "recentCount": 1,
    "lastMentioned": "2026-10"
+  },
+  {
+   "id": "3bbc34869f92",
+   "name": "아웃백스테이크하우스 광화문D타워점",
+   "address": "서울특별시 종로구 종로3길 17",
+   "region": "종로구",
+   "lat": 37.570996,
+   "lng": 126.978911,
+   "oneLiner": "창가 자리에서 광화문 풍경을 보며 먹는 패밀리 레스토랑",
+   "tags": {
+    "kids": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
   },
   {
    "id": "ee21c503c6a4",
@@ -9749,6 +10275,43 @@
    },
    "recentCount": 1,
    "lastMentioned": "2026-12"
+  },
+  {
+   "id": "4487aea1277f",
+   "name": "양재천 겨울눈놀이터",
+   "address": "서울 서초구 양재천동자전거길 484",
+   "region": "서초구",
+   "lat": 37.473693,
+   "lng": 127.036594,
+   "oneLiner": "얼음 썰매와 꼬마 기차가 있어 어린 아이와 가기 좋은 눈 놀이터",
+   "tags": {
+    "kids": 3
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12",
+   "event": {
+    "kind": "festival",
+    "end": "2027-02-21"
+   }
+  },
+  {
+   "id": "94e3c5bafd01",
+   "name": "양주눈꽃축제 눈썰매장",
+   "address": "경기 양주시 장흥면 권율로 594",
+   "region": "양주시",
+   "lat": 37.758108,
+   "lng": 126.968571,
+   "oneLiner": "눈꽃 축제와 함께 여는 양주의 눈썰매장",
+   "tags": {
+    "kids": 3
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12",
+   "event": {
+    "kind": "festival",
+    "start": "2027-01-01",
+    "end": "2027-02-14"
+   }
   },
   {
    "id": "84062a2367ad",
@@ -10684,6 +11247,21 @@
    "lastMentioned": "2026-12"
   },
   {
+   "id": "c63e7556d0c1",
+   "name": "올디스타코",
+   "address": "서울 중구 충무로4길 3",
+   "region": "중구",
+   "lat": 37.565078,
+   "lng": 126.992982,
+   "oneLiner": "비리아 타코로 줄 서는 을지로의 타코집",
+   "tags": {
+    "alone": 2,
+    "date": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-08"
+  },
+  {
    "id": "6df3e247ec8f",
    "name": "올소올소",
    "address": "경기 수원시 팔달구 매산로1가 57-68",
@@ -10693,6 +11271,20 @@
    "oneLiner": "합리적인 가격으로 소고기를 굽는 고깃집",
    "tags": {
     "friends": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
+   "id": "99d30d0c47e9",
+   "name": "와일드벅스",
+   "address": "인천광역시 제물포구 월미로 222",
+   "region": "제물포구",
+   "lat": 37.476253,
+   "lng": 126.599214,
+   "oneLiner": "곤충과 파충류를 손전등을 들고 찾아보는 인천의 체험관",
+   "tags": {
+    "kids": 2
    },
    "recentCount": 1,
    "lastMentioned": "2026-12"
@@ -11057,6 +11649,20 @@
    "oneLiner": "회와 해산물을 한 상으로 먹는 진장동의 횟집",
    "tags": {
     "friends": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
+   "id": "2773fe5c0421",
+   "name": "웅진플레이도시",
+   "address": "경기도 부천시 원미구 조마루로 2",
+   "region": "부천시 원미구",
+   "lat": 37.499974,
+   "lng": 126.744237,
+   "oneLiner": "실내 눈썰매와 놀이 시설이 모인 부천의 테마파크",
+   "tags": {
+    "kids": 2
    },
    "recentCount": 1,
    "lastMentioned": "2026-12"
@@ -11597,6 +12203,34 @@
    "lastMentioned": "2026-11"
   },
   {
+   "id": "fd67fd5679ef",
+   "name": "이회영기념관",
+   "address": "서울 종로구 사직로6길 15",
+   "region": "종로구",
+   "lat": 37.57297,
+   "lng": 126.965488,
+   "oneLiner": "독립운동가 이회영 일가를 기리는 기념관",
+   "tags": {
+    "kids": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
+   "id": "ba0813dfe679",
+   "name": "익선동목장",
+   "address": "서울 종로구 돈화문로 53-2",
+   "region": "종로구",
+   "lat": 37.573322,
+   "lng": 126.991136,
+   "oneLiner": "감자채가 무한 리필되는 익선동의 고깃집",
+   "tags": {
+    "kids": 1
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-06"
+  },
+  {
    "id": "df6d68b843d0",
    "name": "익스프레스노원바이미라쥬",
    "address": "서울 노원구 화랑로 608",
@@ -11620,6 +12254,20 @@
    "oneLiner": "군고구마 브륄레와 컵케이크를 내는 우드톤 카페",
    "tags": {
     "date": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
+   "id": "645ef52fc397",
+   "name": "인사도시유적전시관",
+   "address": "서울 종로구 종로11길 18",
+   "region": "종로구",
+   "lat": 37.570601,
+   "lng": 126.986303,
+   "oneLiner": "건물 지하에서 옛 도시의 집터와 골목 유적을 보는 전시관",
+   "tags": {
+    "kids": 2
    },
    "recentCount": 1,
    "lastMentioned": "2026-12"
@@ -12334,6 +12982,34 @@
    "lastMentioned": "2026-12"
   },
   {
+   "id": "e0792f84ed9e",
+   "name": "종로구립 김창열 화가의 집",
+   "address": "서울 종로구 평창7길 74",
+   "region": "종로구",
+   "lat": 37.616246,
+   "lng": 126.978663,
+   "oneLiner": "물방울 화가가 살던 평창동 집을 연 전시 공간",
+   "tags": {
+    "kids": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
+   "id": "4fb9b957156e",
+   "name": "종로구립 박노수미술관",
+   "address": "서울 종로구 옥인1길 34",
+   "region": "종로구",
+   "lat": 37.581277,
+   "lng": 126.96674,
+   "oneLiner": "화가가 살던 서촌의 옛집을 고친 미술관",
+   "tags": {
+    "kids": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
    "id": "a12218b2ff3c",
    "name": "종점",
    "address": "서울특별시 성북구 고려대로7길 84",
@@ -12617,6 +13293,20 @@
    "lastMentioned": "2026-12"
   },
   {
+   "id": "94902ce6c758",
+   "name": "창경궁 대온실",
+   "address": "서울 종로구 창경궁로 185",
+   "region": "종로구",
+   "lat": 37.578881,
+   "lng": 126.996449,
+   "oneLiner": "궁궐 안 흰 유리 온실에서 식물을 보는 곳",
+   "tags": {
+    "kids": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
+  },
+  {
    "id": "9eb30626481c",
    "name": "창창",
    "address": "서울 종로구 창신12길 37",
@@ -12758,20 +13448,6 @@
    "lastMentioned": "2026-12"
   },
   {
-   "id": "e153fabc6a00",
-   "name": "청운문학도서관",
-   "address": "서울 종로구 자하문로36길 40",
-   "region": "종로구",
-   "lat": 37.590319,
-   "lng": 126.96591,
-   "oneLiner": "창밖 폭포를 보며 책을 읽는 한옥 도서관",
-   "tags": {
-    "date": 2
-   },
-   "recentCount": 1,
-   "lastMentioned": "2026-11"
-  },
-  {
    "id": "3a7b73075dc9",
    "name": "청음카페",
    "address": "인천 부평구 갈산동 382-3",
@@ -12842,6 +13518,20 @@
    },
    "recentCount": 1,
    "lastMentioned": "2026-12"
+  },
+  {
+   "id": "c020f5b461d5",
+   "name": "촨촨지우바",
+   "address": "서울 중구 을지로 157",
+   "region": "중구",
+   "lat": 37.56752,
+   "lng": 126.995427,
+   "oneLiner": "대림상가 3층 거리의 꼬치 술집",
+   "tags": {
+    "date": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-05"
   },
   {
    "id": "b772a0b33500",
@@ -13025,6 +13715,21 @@
    },
    "recentCount": 1,
    "lastMentioned": "2026-03"
+  },
+  {
+   "id": "0fd3d35daca5",
+   "name": "카수 빈티지샵",
+   "address": "서울 중구 충무로 46",
+   "region": "중구",
+   "lat": 37.565123,
+   "lng": 126.992982,
+   "oneLiner": "강아지가 반기는 3층의 빈티지 옷 가게",
+   "tags": {
+    "alone": 2,
+    "date": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-08"
   },
   {
    "id": "c0adf0852313",
@@ -13369,6 +14074,20 @@
    "lastMentioned": "2026-06"
   },
   {
+   "id": "46b35ce41fcf",
+   "name": "카페선셋",
+   "address": "서울 중구 을지로 157",
+   "region": "중구",
+   "lat": 37.56752,
+   "lng": 126.995427,
+   "oneLiner": "다리 위 풍경을 보며 쉬는 대림상가 3층의 카페",
+   "tags": {
+    "date": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-05"
+  },
+  {
    "id": "b5e5ead8ca29",
    "name": "카페시온",
    "address": "부산 사하구 승학로233번길 89",
@@ -13701,6 +14420,21 @@
    },
    "recentCount": 1,
    "lastMentioned": "2026-12"
+  },
+  {
+   "id": "7a0cfbe0ae1c",
+   "name": "콘부",
+   "address": "서울 중구 수표로 42-19",
+   "region": "중구",
+   "lat": 37.565087,
+   "lng": 126.990345,
+   "oneLiner": "봉골레 라멘과 맥주를 내는 라멘집",
+   "tags": {
+    "alone": 2,
+    "date": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-08"
   },
   {
    "id": "b67049d47b8c",
@@ -14463,6 +15197,24 @@
    "lastMentioned": "2026-07"
   },
   {
+   "id": "a64e29bbbf17",
+   "name": "파주 초리골 눈썰매장",
+   "address": "경기 파주시 법원읍 초리골길 284-16",
+   "region": "파주시",
+   "lat": 37.857915,
+   "lng": 126.896004,
+   "oneLiner": "파주 법원읍 초리골의 눈썰매장",
+   "tags": {
+    "kids": 3
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12",
+   "event": {
+    "kind": "festival",
+    "end": "2027-02-14"
+   }
+  },
+  {
    "id": "bfa1d358d1d3",
    "name": "파친코",
    "address": "서울 용산구 한강대로40길 33",
@@ -14784,6 +15536,20 @@
    },
    "recentCount": 1,
    "lastMentioned": "2026-11"
+  },
+  {
+   "id": "c0bf8b3e2389",
+   "name": "푸투라서울",
+   "address": "서울 종로구 북촌로 61",
+   "region": "종로구",
+   "lat": 37.582268,
+   "lng": 126.984727,
+   "oneLiner": "북촌에서 현대 전시를 여는 전시 공간",
+   "tags": {
+    "kids": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-12"
   },
   {
    "id": "82995f11f040",
@@ -15421,6 +16187,20 @@
    },
    "recentCount": 1,
    "lastMentioned": "2026-09"
+  },
+  {
+   "id": "ecb41799f90f",
+   "name": "한양도성박물관",
+   "address": "서울 종로구 율곡로 283",
+   "region": "종로구",
+   "lat": 37.572853,
+   "lng": 127.008513,
+   "oneLiner": "한양도성의 역사를 보는 동대문 성곽 옆 박물관",
+   "tags": {
+    "kids": 2
+   },
+   "recentCount": 1,
+   "lastMentioned": "2026-01"
   },
   {
    "id": "279bb76ea77c",
@@ -16491,6 +17271,20 @@
    "oneLiner": "독서·뜨개 모임에 모임석을 예약해 주는 둔산동 카페",
    "tags": {
     "friends": 3
+   },
+   "recentCount": 0,
+   "lastMentioned": "2026-12"
+  },
+  {
+   "id": "8069b480a0ab",
+   "name": "디키디키",
+   "address": "서울 중구 을지로 281",
+   "region": "중구",
+   "lat": 37.568015,
+   "lng": 127.010912,
+   "oneLiner": "블록·자석·역할 놀이 공간이 한눈에 보이는 DDP 안의 넓은 창의 놀이터",
+   "tags": {
+    "kids": 3
    },
    "recentCount": 0,
    "lastMentioned": "2026-12"
