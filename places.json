@@ -20,6 +20,25 @@
    "lastMentioned": "2026-12"
   },
   {
+   "id": "b4961a4454a3",
+   "name": "서울빛초롱축제",
+   "address": "서울 중구 청계천로 40",
+   "region": "중구",
+   "lat": 37.568528,
+   "lng": 126.981629,
+   "oneLiner": "청계천을 따라 빛 조형물과 포켓몬 트리를 보며 걷는 겨울 빛 축제",
+   "tags": {
+    "kids": 2
+   },
+   "recentCount": 8,
+   "lastMentioned": "2026-12",
+   "event": {
+    "kind": "festival",
+    "start": "2026-12-11",
+    "end": "2027-01-31"
+   }
+  },
+  {
    "id": "bd9fbe7f69e6",
    "name": "필담",
    "address": "서울 마포구 동교로 55",
